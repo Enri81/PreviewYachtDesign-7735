@@ -1,0 +1,82 @@
+[
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p1-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p1-cover-768.webp 768w, /images/yacht/cycle/p1-cover-1280.webp 1280w, /images/yacht/cycle/p1-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p1-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p1-thumb-160.webp 160w, /images/yacht/cycle/p1-thumb-320.webp 320w, /images/yacht/cycle/p1-thumb-480.webp 480w"
+    }
+  },
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p2-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p2-cover-768.webp 768w, /images/yacht/cycle/p2-cover-1280.webp 1280w, /images/yacht/cycle/p2-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p2-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p2-thumb-160.webp 160w, /images/yacht/cycle/p2-thumb-320.webp 320w, /images/yacht/cycle/p2-thumb-480.webp 480w"
+    }
+  },
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p3-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p3-cover-768.webp 768w, /images/yacht/cycle/p3-cover-1280.webp 1280w, /images/yacht/cycle/p3-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p3-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p3-thumb-160.webp 160w, /images/yacht/cycle/p3-thumb-320.webp 320w, /images/yacht/cycle/p3-thumb-480.webp 480w"
+    }
+  },
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p4-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p4-cover-768.webp 768w, /images/yacht/cycle/p4-cover-1280.webp 1280w, /images/yacht/cycle/p4-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p4-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p4-thumb-160.webp 160w, /images/yacht/cycle/p4-thumb-320.webp 320w, /images/yacht/cycle/p4-thumb-480.webp 480w"
+    }
+  },
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p5-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p5-cover-768.webp 768w, /images/yacht/cycle/p5-cover-1280.webp 1280w, /images/yacht/cycle/p5-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p5-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p5-thumb-160.webp 160w, /images/yacht/cycle/p5-thumb-320.webp 320w, /images/yacht/cycle/p5-thumb-480.webp 480w"
+    }
+  },
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p6-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p6-cover-768.webp 768w, /images/yacht/cycle/p6-cover-1280.webp 1280w, /images/yacht/cycle/p6-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p6-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p6-thumb-160.webp 160w, /images/yacht/cycle/p6-thumb-320.webp 320w, /images/yacht/cycle/p6-thumb-480.webp 480w"
+    }
+  },
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p7-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p7-cover-768.webp 768w, /images/yacht/cycle/p7-cover-1280.webp 1280w, /images/yacht/cycle/p7-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p7-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p7-thumb-160.webp 160w, /images/yacht/cycle/p7-thumb-320.webp 320w, /images/yacht/cycle/p7-thumb-480.webp 480w"
+    }
+  },
+  {
+    "hero": {
+      "src": "/images/yacht/cycle/p8-cover-1280.webp",
+      "srcSet": "/images/yacht/cycle/p8-cover-768.webp 768w, /images/yacht/cycle/p8-cover-1280.webp 1280w, /images/yacht/cycle/p8-cover-1920.webp 1920w"
+    },
+    "thumb": {
+      "src": "/images/yacht/cycle/p8-thumb-160.webp",
+      "srcSet": "/images/yacht/cycle/p8-thumb-160.webp 160w, /images/yacht/cycle/p8-thumb-320.webp 320w, /images/yacht/cycle/p8-thumb-480.webp 480w"
+    }
+  }
+]

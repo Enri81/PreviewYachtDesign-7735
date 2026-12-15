@@ -1,0 +1,278 @@
+{
+  "hero": {
+    "src": "/images/yacht/hd/hero-960.webp",
+    "srcSet": "/images/yacht/hd/hero-640.webp 640w, /images/yacht/hd/hero-960.webp 960w, /images/yacht/hd/hero-1280.webp 1280w, /images/yacht/hd/hero-1440.webp 1440w, /images/yacht/hd/hero-1920.webp 1920w, /images/yacht/hd/hero-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "hero-mobile": {
+    "src": "/images/yacht/hd/hero-mobile-780.webp",
+    "srcSet": "/images/yacht/hd/hero-mobile-390.webp 390w, /images/yacht/hd/hero-mobile-520.webp 520w, /images/yacht/hd/hero-mobile-780.webp 780w, /images/yacht/hd/hero-mobile-1040.webp 1040w, /images/yacht/hd/hero-mobile-1280.webp 1280w",
+    "width": 780,
+    "height": 1182
+  },
+  "factory": {
+    "src": "/images/yacht/hd/factory-720.webp",
+    "srcSet": "/images/yacht/hd/factory-480.webp 480w, /images/yacht/hd/factory-720.webp 720w, /images/yacht/hd/factory-960.webp 960w, /images/yacht/hd/factory-1280.webp 1280w, /images/yacht/hd/factory-1600.webp 1600w",
+    "width": 720,
+    "height": 471
+  },
+  "model": {
+    "src": "/images/yacht/hd/model-960.webp",
+    "srcSet": "/images/yacht/hd/model-640.webp 640w, /images/yacht/hd/model-960.webp 960w, /images/yacht/hd/model-1280.webp 1280w, /images/yacht/hd/model-1600.webp 1600w, /images/yacht/hd/model-1920.webp 1920w, /images/yacht/hd/model-2400.webp 2400w",
+    "width": 960,
+    "height": 571
+  },
+  "model-editorial": {
+    "src": "/images/yacht/hd/model-editorial-720.webp",
+    "srcSet": "/images/yacht/hd/model-editorial-480.webp 480w, /images/yacht/hd/model-editorial-720.webp 720w, /images/yacht/hd/model-editorial-960.webp 960w, /images/yacht/hd/model-editorial-1280.webp 1280w, /images/yacht/hd/model-editorial-1600.webp 1600w",
+    "width": 720,
+    "height": 487
+  },
+  "new": {
+    "src": "/images/yacht/hd/new-720.webp",
+    "srcSet": "/images/yacht/hd/new-480.webp 480w, /images/yacht/hd/new-720.webp 720w, /images/yacht/hd/new-960.webp 960w, /images/yacht/hd/new-1280.webp 1280w, /images/yacht/hd/new-1600.webp 1600w",
+    "width": 720,
+    "height": 468
+  },
+  "design": {
+    "src": "/images/yacht/hd/design-960.webp",
+    "srcSet": "/images/yacht/hd/design-640.webp 640w, /images/yacht/hd/design-960.webp 960w, /images/yacht/hd/design-1280.webp 1280w, /images/yacht/hd/design-1600.webp 1600w, /images/yacht/hd/design-1920.webp 1920w, /images/yacht/hd/design-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "tile-design": {
+    "src": "/images/yacht/hd/tile-design-720.webp",
+    "srcSet": "/images/yacht/hd/tile-design-240.webp 240w, /images/yacht/hd/tile-design-360.webp 360w, /images/yacht/hd/tile-design-480.webp 480w, /images/yacht/hd/tile-design-720.webp 720w, /images/yacht/hd/tile-design-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "molds": {
+    "src": "/images/yacht/hd/molds-960.webp",
+    "srcSet": "/images/yacht/hd/molds-640.webp 640w, /images/yacht/hd/molds-960.webp 960w, /images/yacht/hd/molds-1280.webp 1280w, /images/yacht/hd/molds-1600.webp 1600w, /images/yacht/hd/molds-1920.webp 1920w, /images/yacht/hd/molds-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "tile-molds": {
+    "src": "/images/yacht/hd/tile-molds-720.webp",
+    "srcSet": "/images/yacht/hd/tile-molds-240.webp 240w, /images/yacht/hd/tile-molds-360.webp 360w, /images/yacht/hd/tile-molds-480.webp 480w, /images/yacht/hd/tile-molds-720.webp 720w, /images/yacht/hd/tile-molds-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "carbon": {
+    "src": "/images/yacht/hd/carbon-960.webp",
+    "srcSet": "/images/yacht/hd/carbon-640.webp 640w, /images/yacht/hd/carbon-960.webp 960w, /images/yacht/hd/carbon-1280.webp 1280w, /images/yacht/hd/carbon-1600.webp 1600w, /images/yacht/hd/carbon-1920.webp 1920w, /images/yacht/hd/carbon-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "tile-carbon": {
+    "src": "/images/yacht/hd/tile-carbon-720.webp",
+    "srcSet": "/images/yacht/hd/tile-carbon-240.webp 240w, /images/yacht/hd/tile-carbon-360.webp 360w, /images/yacht/hd/tile-carbon-480.webp 480w, /images/yacht/hd/tile-carbon-720.webp 720w, /images/yacht/hd/tile-carbon-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "infusion": {
+    "src": "/images/yacht/hd/infusion-960.webp",
+    "srcSet": "/images/yacht/hd/infusion-640.webp 640w, /images/yacht/hd/infusion-960.webp 960w, /images/yacht/hd/infusion-1280.webp 1280w, /images/yacht/hd/infusion-1600.webp 1600w, /images/yacht/hd/infusion-1920.webp 1920w, /images/yacht/hd/infusion-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "tile-infusion": {
+    "src": "/images/yacht/hd/tile-infusion-720.webp",
+    "srcSet": "/images/yacht/hd/tile-infusion-240.webp 240w, /images/yacht/hd/tile-infusion-360.webp 360w, /images/yacht/hd/tile-infusion-480.webp 480w, /images/yacht/hd/tile-infusion-720.webp 720w, /images/yacht/hd/tile-infusion-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "painting": {
+    "src": "/images/yacht/hd/painting-960.webp",
+    "srcSet": "/images/yacht/hd/painting-640.webp 640w, /images/yacht/hd/painting-960.webp 960w, /images/yacht/hd/painting-1280.webp 1280w, /images/yacht/hd/painting-1600.webp 1600w, /images/yacht/hd/painting-1920.webp 1920w, /images/yacht/hd/painting-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "tile-painting": {
+    "src": "/images/yacht/hd/tile-painting-720.webp",
+    "srcSet": "/images/yacht/hd/tile-painting-240.webp 240w, /images/yacht/hd/tile-painting-360.webp 360w, /images/yacht/hd/tile-painting-480.webp 480w, /images/yacht/hd/tile-painting-720.webp 720w, /images/yacht/hd/tile-painting-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "composites": {
+    "src": "/images/yacht/hd/composites-960.webp",
+    "srcSet": "/images/yacht/hd/composites-640.webp 640w, /images/yacht/hd/composites-960.webp 960w, /images/yacht/hd/composites-1280.webp 1280w, /images/yacht/hd/composites-1600.webp 1600w, /images/yacht/hd/composites-1920.webp 1920w, /images/yacht/hd/composites-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "tile-composites": {
+    "src": "/images/yacht/hd/tile-composites-720.webp",
+    "srcSet": "/images/yacht/hd/tile-composites-240.webp 240w, /images/yacht/hd/tile-composites-360.webp 360w, /images/yacht/hd/tile-composites-480.webp 480w, /images/yacht/hd/tile-composites-720.webp 720w, /images/yacht/hd/tile-composites-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "tile-services": {
+    "src": "/images/yacht/hd/tile-services-720.webp",
+    "srcSet": "/images/yacht/hd/tile-services-240.webp 240w, /images/yacht/hd/tile-services-360.webp 360w, /images/yacht/hd/tile-services-480.webp 480w, /images/yacht/hd/tile-services-720.webp 720w, /images/yacht/hd/tile-services-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "tile-cycle": {
+    "src": "/images/yacht/hd/tile-cycle-720.webp",
+    "srcSet": "/images/yacht/hd/tile-cycle-240.webp 240w, /images/yacht/hd/tile-cycle-360.webp 360w, /images/yacht/hd/tile-cycle-480.webp 480w, /images/yacht/hd/tile-cycle-720.webp 720w, /images/yacht/hd/tile-cycle-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "tile-models": {
+    "src": "/images/yacht/hd/tile-models-720.webp",
+    "srcSet": "/images/yacht/hd/tile-models-240.webp 240w, /images/yacht/hd/tile-models-360.webp 360w, /images/yacht/hd/tile-models-480.webp 480w, /images/yacht/hd/tile-models-720.webp 720w, /images/yacht/hd/tile-models-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "tile-seats": {
+    "src": "/images/yacht/hd/tile-seats-720.webp",
+    "srcSet": "/images/yacht/hd/tile-seats-240.webp 240w, /images/yacht/hd/tile-seats-360.webp 360w, /images/yacht/hd/tile-seats-480.webp 480w, /images/yacht/hd/tile-seats-720.webp 720w, /images/yacht/hd/tile-seats-960.webp 960w",
+    "width": 720,
+    "height": 600
+  },
+  "company-workshop": {
+    "src": "/images/yacht/hd/company-workshop-720.webp",
+    "srcSet": "/images/yacht/hd/company-workshop-480.webp 480w, /images/yacht/hd/company-workshop-720.webp 720w, /images/yacht/hd/company-workshop-960.webp 960w, /images/yacht/hd/company-workshop-1280.webp 1280w, /images/yacht/hd/company-workshop-1600.webp 1600w",
+    "width": 720,
+    "height": 405
+  },
+  "company-milling": {
+    "src": "/images/yacht/hd/company-milling-720.webp",
+    "srcSet": "/images/yacht/hd/company-milling-480.webp 480w, /images/yacht/hd/company-milling-720.webp 720w, /images/yacht/hd/company-milling-960.webp 960w, /images/yacht/hd/company-milling-1280.webp 1280w, /images/yacht/hd/company-milling-1600.webp 1600w",
+    "width": 720,
+    "height": 405
+  },
+  "company-finishing": {
+    "src": "/images/yacht/hd/company-finishing-720.webp",
+    "srcSet": "/images/yacht/hd/company-finishing-480.webp 480w, /images/yacht/hd/company-finishing-720.webp 720w, /images/yacht/hd/company-finishing-960.webp 960w, /images/yacht/hd/company-finishing-1280.webp 1280w, /images/yacht/hd/company-finishing-1600.webp 1600w",
+    "width": 720,
+    "height": 405
+  },
+  "model-workflow": {
+    "src": "/images/yacht/hd/model-workflow-720.webp",
+    "srcSet": "/images/yacht/hd/model-workflow-480.webp 480w, /images/yacht/hd/model-workflow-720.webp 720w, /images/yacht/hd/model-workflow-960.webp 960w, /images/yacht/hd/model-workflow-1280.webp 1280w, /images/yacht/hd/model-workflow-1600.webp 1600w",
+    "width": 720,
+    "height": 405
+  },
+  "service-plan-work": {
+    "src": "/images/yacht/hd/service-plan-work-720.webp",
+    "srcSet": "/images/yacht/hd/service-plan-work-480.webp 480w, /images/yacht/hd/service-plan-work-720.webp 720w, /images/yacht/hd/service-plan-work-960.webp 960w, /images/yacht/hd/service-plan-work-1280.webp 1280w, /images/yacht/hd/service-plan-work-1600.webp 1600w",
+    "width": 720,
+    "height": 405
+  },
+  "profile-workshop": {
+    "src": "/images/yacht/hd/profile-workshop-720.webp",
+    "srcSet": "/images/yacht/hd/profile-workshop-480.webp 480w, /images/yacht/hd/profile-workshop-720.webp 720w, /images/yacht/hd/profile-workshop-960.webp 960w, /images/yacht/hd/profile-workshop-1280.webp 1280w, /images/yacht/hd/profile-workshop-1600.webp 1600w",
+    "width": 720,
+    "height": 471
+  },
+  "new-hero": {
+    "src": "/images/yacht/hd/new-hero-960.webp",
+    "srcSet": "/images/yacht/hd/new-hero-640.webp 640w, /images/yacht/hd/new-hero-960.webp 960w, /images/yacht/hd/new-hero-1280.webp 1280w, /images/yacht/hd/new-hero-1600.webp 1600w, /images/yacht/hd/new-hero-1920.webp 1920w, /images/yacht/hd/new-hero-2400.webp 2400w",
+    "width": 960,
+    "height": 568
+  },
+  "new-spread": {
+    "src": "/images/yacht/hd/new-spread-720.webp",
+    "srcSet": "/images/yacht/hd/new-spread-480.webp 480w, /images/yacht/hd/new-spread-720.webp 720w, /images/yacht/hd/new-spread-960.webp 960w, /images/yacht/hd/new-spread-1280.webp 1280w, /images/yacht/hd/new-spread-1600.webp 1600w",
+    "width": 720,
+    "height": 540
+  },
+  "new-aerial": {
+    "src": "/images/yacht/hd/new-aerial-720.webp",
+    "srcSet": "/images/yacht/hd/new-aerial-480.webp 480w, /images/yacht/hd/new-aerial-720.webp 720w, /images/yacht/hd/new-aerial-960.webp 960w, /images/yacht/hd/new-aerial-1280.webp 1280w, /images/yacht/hd/new-aerial-1600.webp 1600w",
+    "width": 720,
+    "height": 288
+  },
+  "new-tools": {
+    "src": "/images/yacht/hd/new-tools-720.webp",
+    "srcSet": "/images/yacht/hd/new-tools-480.webp 480w, /images/yacht/hd/new-tools-720.webp 720w, /images/yacht/hd/new-tools-960.webp 960w, /images/yacht/hd/new-tools-1280.webp 1280w, /images/yacht/hd/new-tools-1600.webp 1600w",
+    "width": 720,
+    "height": 405
+  },
+  "model-mould": {
+    "src": "/images/yacht/hd/model-mould-720.webp",
+    "srcSet": "/images/yacht/hd/model-mould-480.webp 480w, /images/yacht/hd/model-mould-720.webp 720w, /images/yacht/hd/model-mould-960.webp 960w, /images/yacht/hd/model-mould-1280.webp 1280w, /images/yacht/hd/model-mould-1600.webp 1600w",
+    "width": 720,
+    "height": 480
+  },
+  "new-hero-mobile": {
+    "src": "/images/yacht/hd/new-hero-mobile-780.webp",
+    "srcSet": "/images/yacht/hd/new-hero-mobile-390.webp 390w, /images/yacht/hd/new-hero-mobile-520.webp 520w, /images/yacht/hd/new-hero-mobile-780.webp 780w, /images/yacht/hd/new-hero-mobile-1040.webp 1040w",
+    "width": 780,
+    "height": 896
+  },
+  "seller-cockpit": {
+    "src": "/images/yacht/hd/seller-cockpit-720.webp",
+    "srcSet": "/images/yacht/hd/seller-cockpit-360.webp 360w, /images/yacht/hd/seller-cockpit-480.webp 480w, /images/yacht/hd/seller-cockpit-720.webp 720w, /images/yacht/hd/seller-cockpit-960.webp 960w, /images/yacht/hd/seller-cockpit-1280.webp 1280w, /images/yacht/seller-cockpit.webp 1440w",
+    "width": 720,
+    "height": 404
+  },
+  "seller-detail": {
+    "src": "/images/yacht/hd/seller-detail-720.webp",
+    "srcSet": "/images/yacht/hd/seller-detail-360.webp 360w, /images/yacht/hd/seller-detail-480.webp 480w, /images/yacht/hd/seller-detail-720.webp 720w, /images/yacht/hd/seller-detail-960.webp 960w, /images/yacht/hd/seller-detail-1280.webp 1280w, /images/yacht/seller-detail.webp 1440w",
+    "width": 720,
+    "height": 404
+  },
+  "seller-911": {
+    "src": "/images/yacht/seller-911.webp",
+    "srcSet": "/images/yacht/hd/seller-911-360.webp 360w, /images/yacht/hd/seller-911-480.webp 480w, /images/yacht/seller-911.webp 717w",
+    "width": 717,
+    "height": 960
+  },
+  "seller-custom": {
+    "src": "/images/yacht/hd/seller-custom-720.webp",
+    "srcSet": "/images/yacht/hd/seller-custom-360.webp 360w, /images/yacht/hd/seller-custom-480.webp 480w, /images/yacht/hd/seller-custom-720.webp 720w, /images/yacht/seller-custom.webp 960w",
+    "width": 720,
+    "height": 631
+  },
+  "seller-experience": {
+    "src": "/images/yacht/hd/seller-experience-720.webp",
+    "srcSet": "/images/yacht/hd/seller-experience-360.webp 360w, /images/yacht/hd/seller-experience-480.webp 480w, /images/yacht/hd/seller-experience-720.webp 720w, /images/yacht/seller-experience.webp 822w",
+    "width": 720,
+    "height": 788
+  },
+  "seller-sport": {
+    "src": "/images/yacht/hd/seller-sport-720.webp",
+    "srcSet": "/images/yacht/hd/seller-sport-360.webp 360w, /images/yacht/hd/seller-sport-480.webp 480w, /images/yacht/hd/seller-sport-720.webp 720w, /images/yacht/seller-sport.webp 822w",
+    "width": 720,
+    "height": 788
+  },
+  "seller-velvet": {
+    "src": "/images/yacht/seller-velvet.webp",
+    "srcSet": "/images/yacht/hd/seller-velvet-360.webp 360w, /images/yacht/hd/seller-velvet-480.webp 480w, /images/yacht/seller-velvet.webp 672w",
+    "width": 672,
+    "height": 900
+  },
+  "seller-sketch": {
+    "src": "/images/yacht/hd/seller-sketch-720.webp",
+    "srcSet": "/images/yacht/hd/seller-sketch-360.webp 360w, /images/yacht/hd/seller-sketch-480.webp 480w, /images/yacht/hd/seller-sketch-720.webp 720w, /images/yacht/hd/seller-sketch-960.webp 960w, /images/yacht/seller-sketch.webp 1000w",
+    "width": 720,
+    "height": 511
+  },
+  "seller-logo": {
+    "src": "/images/yacht/hd/seller-logo-336.webp",
+    "srcSet": "/images/yacht/hd/seller-logo-112.webp 112w, /images/yacht/hd/seller-logo-224.webp 224w, /images/yacht/hd/seller-logo-336.webp 336w",
+    "width": 336,
+    "height": 337
+  },
+  "seller-detail-mobile": {
+    "src": "/images/yacht/hd/seller-detail-mobile-566.webp",
+    "srcSet": "/images/yacht/hd/seller-detail-mobile-390.webp 390w, /images/yacht/hd/seller-detail-mobile-520.webp 520w, /images/yacht/hd/seller-detail-mobile-566.webp 566w",
+    "width": 566,
+    "height": 809
+  },
+  "seller-cockpit-mobile": {
+    "src": "/images/yacht/hd/seller-cockpit-mobile-582.webp",
+    "srcSet": "/images/yacht/hd/seller-cockpit-mobile-390.webp 390w, /images/yacht/hd/seller-cockpit-mobile-520.webp 520w, /images/yacht/hd/seller-cockpit-mobile-582.webp 582w",
+    "width": 582,
+    "height": 809
+  },
+  "seller-work": {
+    "src": "/images/yacht/hd/seller-work-720.webp",
+    "srcSet": "/images/yacht/hd/seller-work-480.webp 480w, /images/yacht/hd/seller-work-720.webp 720w, /images/yacht/hd/seller-work-960.webp 960w, /images/yacht/hd/seller-work-1142.webp 1142w",
+    "width": 720,
+    "height": 530
+  }
+}

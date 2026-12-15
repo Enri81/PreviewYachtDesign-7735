@@ -1,0 +1,1421 @@
+[
+  {
+    "key": "home",
+    "lang": "it",
+    "path": "/",
+    "original": "/",
+    "label": "Home",
+    "body": "Le imbarcazioni sono la nostra arte.\nYacht Design è una società decennale specializzata nella realizzazione di stampi e componenti in vetroresina sia per il settore nautico che per il settore automotive.\nScopri chi siamo\nIL NOSTRO CICLO PRODUTTIVO\nOGNI YACHT HA UNA STORIA\ne noi vogliamo condividerla con te, guidandoti lungo tutto il processo produttivo.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "home",
+    "lang": "en",
+    "path": "/en/home-en/",
+    "original": "/en/home-en/",
+    "label": "Home",
+    "body": "Boats are our art.\nYacht Design is a decade-old company specializing in the production of molds and fiberglass components for both the nautical and automotive sectors.\nDiscover who we are\nOUR PRODUCTION CYCLE\nEVERY YACHT HAS A STORY\nand we want to share it with you, guiding you through the entire production process.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "home",
+    "lang": "es",
+    "path": "/es/home-es/",
+    "original": "/es/home-es/",
+    "label": "Home",
+    "body": "Las embarcaciones son nuestro arte.\nYacht Design es una empresa con más de diez años de experiencia, especializada en la fabricación de moldes y componentes de fibra de vidrio tanto para el sector náutico como para el sector automotriz.\nDescubre quiénes somos\nNUESTRO CICLO DE PRODUCCIÓN\nCADA YATE TIENE UNA HISTORIA\ny queremos compartirla contigo, guiándote a lo largo de todo el proceso de producción.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "home",
+    "lang": "fr",
+    "path": "/fr/home-fr/",
+    "original": "/fr/home-fr/",
+    "label": "Home",
+    "body": "Les bateaux sont notre art.\nYacht Design est une entreprise forte de dix ans d’expérience, spécialisée dans la fabrication de moules et de composants en fibre de verre pour les secteurs nautique et automobile.\nDécouvrez qui nous sommes\nNOTRE CYCLE DE PRODUCTION\nCHAQUE YACHT A UNE HISTOIRE\net nous voulons la partager avec vous, en vous guidant tout au long du processus de production.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "services",
+    "lang": "it",
+    "path": "/servizi/",
+    "original": "/servizi/",
+    "label": "Servizi",
+    "body": "Dalla terra al mare, percorso di qualità.\nLe imbarcazioni sono la nostra arte. Seguiamo ogni fase costruttiva dal progetto CAD alla messa in mare, ogni dettaglio e particolare viene curato nel nostro stabilimento di Leinì.\nProgettazione\nEsperti di modellazione cad del nostro ufficio tecnico sono pronti ad assisterti nella fase progettuale.\nStampi\nSeguiamo il progetto dalla nascita, yacht interamente curati in sede.\nCarbonio\nTecnologia e leggerezza per mare sono essenziali.\nInfusione\nIl metodo più idoneo per la costruzione di scafi in vetroresina.\nVerniciatura\nConcludiamo e lasciamo salpare lo yacht verso il suo percorso.",
+    "id": 8,
+    "type": "pages"
+  },
+  {
+    "key": "services",
+    "lang": "en",
+    "path": "/en/services/",
+    "original": "/en/services/",
+    "label": "Services",
+    "body": "From land to sea, a journey of quality.\nBoats are our art. We follow every construction phase, from the CAD design to the launch, with every detail and component carefully crafted in our Leinì facility.\nDesign\nOur technical office's CAD modeling experts are ready to assist you in the design phase.\nMolds\nWe follow the project from its inception, with yachts entirely crafted in-house.\nCarbon\nTechnology and lightness are essential for the sea.\nInfusion\nThe most suitable method for building fiberglass hulls.\nPainting\nWe complete the process and let the yacht set sail on its journey.",
+    "id": 263,
+    "type": "pages"
+  },
+  {
+    "key": "services",
+    "lang": "es",
+    "path": "/es/servicios/",
+    "original": "/es/servicios/",
+    "label": "Servicios",
+    "body": "De la tierra al mar, un camino de calidad.\nLas embarcaciones son nuestro arte. Seguimos cada fase de construcción, desde el diseño CAD hasta la botadura, cuidando cada detalle y componente en nuestras instalaciones de Leinì.\nDiseño\nLos expertos en modelado CAD de nuestra oficina técnica están listos para asistirte en la fase de diseño.\nMoldes\nSeguimos el proyecto desde su inicio, con yates completamente elaborados en nuestra sede.\nCarbono\nTecnología y ligereza son esenciales para el mar.\nInfusión\nEl método más adecuado para la construcción de cascos de fibra de vidrio.\nPintura\nFinalizamos el proceso y dejamos que el yate zarpe hacia su destino.",
+    "id": 264,
+    "type": "pages"
+  },
+  {
+    "key": "services",
+    "lang": "fr",
+    "path": "/fr/services-fr/",
+    "original": "/fr/services-fr/",
+    "label": "Services",
+    "body": "De la terre à la mer, un parcours de qualité.\nLes bateaux sont notre art. Nous suivons chaque phase de construction, du projet CAO jusqu’à la mise à l’eau, en prenant soin de chaque détail et composant dans notre usine de Leinì.\nConception\nLes experts en modélisation CAD de notre bureau technique sont prêts à vous assister dans la phase de conception.\nMoules\nNous suivons le projet dès sa naissance, avec des yachts entièrement réalisés en interne.\nCarbone\nTechnologie et légèreté sont essentielles pour la mer.\nInfusion\nLa méthode la plus appropriée pour la construction de coques en fibre de verre.\nPeinture\nNous terminons le processus et laissons le yacht prendre la mer vers son avenir.",
+    "id": 265,
+    "type": "pages"
+  },
+  {
+    "key": "design",
+    "lang": "it",
+    "path": "/servizi/progettazione/",
+    "original": "/servizi/progettazione/",
+    "label": "Progettazione",
+    "body": "Estetica, funzionalità e innovazione\nCon passione e competenza, diamo vita a creazioni che raccontano storie di eccellenza e design.\nOgni progetto è unico, studiato su misura per soddisfare le esigenze dei nostri clienti e valorizzare al massimo ogni dettaglio.\nEsperti in progettazione cad\nGrazie ai nostri esperti CAD, trasformiamo idee in soluzioni concrete, combinando estetica, funzionalità e innovazione.\nLeggi l’approfondimento",
+    "id": 39,
+    "type": "pages"
+  },
+  {
+    "key": "design",
+    "lang": "en",
+    "path": "/en/services/design/",
+    "original": "/en/services/design/",
+    "label": "Design",
+    "body": "Aesthetics, functionality, and innovation\nWith passion and expertise, we bring creations to life that tell stories of excellence and design.\nEach project is unique, tailored to meet our clients’ needs and enhance every detail to the fullest.\nExperts in CAD design\nThanks to our CAD experts, we transform ideas into concrete solutions, combining aesthetics, functionality, and innovation.\nRead the in-depth article",
+    "id": 289,
+    "type": "pages"
+  },
+  {
+    "key": "design",
+    "lang": "es",
+    "path": "/es/servicios/diseno/",
+    "original": "/es/servicios/diseno/",
+    "label": "Diseño",
+    "body": "Estética, funcionalidad e innovación\nCon pasión y experiencia, damos vida a creaciones que cuentan historias de excelencia y diseño.\nCada proyecto es único, diseñado a medida para satisfacer las necesidades de nuestros clientes y resaltar cada detalle al máximo.\nExpertos en diseño CAD\nGracias a nuestros expertos en CAD, transformamos ideas en soluciones concretas, combinando estética, funcionalidad e innovación.\nLeer más",
+    "id": 290,
+    "type": "pages"
+  },
+  {
+    "key": "design",
+    "lang": "fr",
+    "path": "/fr/services-fr/conception/",
+    "original": "/fr/services-fr/conception/",
+    "label": "Conception",
+    "body": "Esthétique, fonctionnalité et innovation\nAvec passion et expertise, nous donnons vie à des créations qui racontent des histoires d’excellence et de design.\nChaque projet est unique, conçu sur mesure pour répondre aux besoins de nos clients et valoriser chaque détail au maximum.\nExperts en conception CAD\nGrâce à nos experts en CAD, nous transformons les idées en solutions concrètes, alliant esthétique, fonctionnalité et innovation.\nEn savoir plus",
+    "id": 291,
+    "type": "pages"
+  },
+  {
+    "key": "molds",
+    "lang": "it",
+    "path": "/servizi/stampi/",
+    "original": "/servizi/stampi/",
+    "label": "Stampi",
+    "body": "Per realizzare qualsiasi oggetto in materiale composito , è fondamentale disporre di uno stampo su cui modellare il manufatto desiderato. Lo stampo permette di definire con precisione la forma, le dimensioni e le caratteristiche del pezzo finale, garantendo un risultato uniforme e ripetibile.\nIl punto di partenza per la costruzione di uno stampo è il modello master , che funge da riferimento principale. Questo modello deve essere realizzato in scala 1:1, riproducendo fedelmente ogni dettaglio dell’oggetto finale. La qualità del modello master incide direttamente sulla precisione dello stampo e, di conseguenza, sulla riuscita del manufatto in composito.\nLa scelta dei materiali per il modello e per lo stampo dipende dall’applicazione finale, dalla complessità della geometria e dal numero di pezzi che si intende produrre. In molti casi, si utilizzano materiali come resine, schiume, legno o metalli per la creazione del master, mentre gli stampi possono essere realizzati in vetroresina, carbonio o altri compositi avanzati.\nUn’accurata progettazione e lavorazione del modello master sono quindi essenziali per ottenere stampi di alta qualità e prodotti finali che rispettino gli standard richiesti.\nLeggi l’approfondimento",
+    "id": 52,
+    "type": "pages"
+  },
+  {
+    "key": "molds",
+    "lang": "en",
+    "path": "/en/services/molds/",
+    "original": "/en/services/molds/",
+    "label": "Molds",
+    "body": "To create any object in composite material, it is essential to have a mold on which to shape the desired product. The mold precisely defines the shape, dimensions, and characteristics of the final piece, ensuring a uniform and repeatable result.\nThe starting point for mold construction is the master model, which serves as the primary reference. This model must be made at a 1:1 scale, faithfully reproducing every detail of the final object. The quality of the master model directly affects the accuracy of the mold and, consequently, the success of the composite product.\nThe choice of materials for the model and the mold depends on the final application, the complexity of the geometry, and the number of pieces to be produced. Often, materials such as resins, foams, wood, or metals are used for the master, while molds can be made of fiberglass, carbon fiber, or other advanced composites.\nAccurate design and precise manufacturing of the master model are therefore essential to obtaining high-quality molds and final products that meet the required standards.\nRead the in-depth article",
+    "id": 292,
+    "type": "pages"
+  },
+  {
+    "key": "molds",
+    "lang": "es",
+    "path": "/es/servicios/moldes/",
+    "original": "/es/servicios/moldes/",
+    "label": "Moldes",
+    "body": "Para fabricar cualquier objeto en material compuesto, es fundamental disponer de un molde sobre el cual modelar la pieza deseada. El molde permite definir con precisión la forma, dimensiones y características del producto final, garantizando un resultado uniforme y reproducible.\nEl punto de partida para la construcción de un molde es el modelo maestro, que actúa como referencia principal. Este modelo debe realizarse a escala 1:1, reproduciendo fielmente cada detalle del objeto final. La calidad del modelo maestro influye directamente en la precisión del molde y, en consecuencia, en el éxito del producto en material compuesto.\nLa elección de materiales para el modelo y el molde depende de la aplicación final, la complejidad de la geometría y el número de piezas a producir. En muchos casos, se utilizan resinas, espumas, madera o metales para la creación del modelo maestro, mientras que los moldes pueden fabricarse en fibra de vidrio, carbono u otros compuestos avanzados.\nUn diseño preciso y una fabricación minuciosa del modelo maestro son esenciales para obtener moldes de alta calidad y productos finales que cumplan con los estándares requeridos.\nLeer más",
+    "id": 293,
+    "type": "pages"
+  },
+  {
+    "key": "molds",
+    "lang": "fr",
+    "path": "/fr/services-fr/moules/",
+    "original": "/fr/services-fr/moules/",
+    "label": "Moules",
+    "body": "Pour créer tout objet en matériau composite, il est essentiel de disposer d’un moule sur lequel façonner la pièce souhaitée. Le moule permet de définir avec précision la forme, les dimensions et les caractéristiques du produit final, garantissant un résultat uniforme et reproductible.\nLe point de départ de la fabrication d’un moule est le modèle maître, qui sert de référence principale. Ce modèle doit être réalisé à l’échelle 1:1, reproduisant fidèlement chaque détail de l’objet final. La qualité du modèle maître influence directement la précision du moule et, par conséquent, la réussite du produit en composite.\nLe choix des matériaux pour le modèle et le moule dépend de l’application finale, de la complexité de la géométrie et du nombre de pièces à produire. Dans de nombreux cas, on utilise des résines, des mousses, du bois ou des métaux pour la création du modèle maître, tandis que les moules peuvent être fabriqués en fibre de verre, en carbone ou en d’autres composites avancés.\nUne conception soignée et une fabrication précise du modèle maître sont donc essentielles pour obtenir des moules de haute qualité et des produits finaux conformes aux normes requises.\nEn savoir plus",
+    "id": 294,
+    "type": "pages"
+  },
+  {
+    "key": "carbon",
+    "lang": "it",
+    "path": "/servizi/carbonio/",
+    "original": "/servizi/carbonio/",
+    "label": "Carbonio",
+    "body": "La fibra di carbonio è un materiale che si presenta sotto forma di tessuto con trama e ordito. All’interno della Yacht Design, tale materiale viene lavorato con la tecnica dell’infusione e impregnato con resine vinilestere o epossidiche.\nL’unione dei due elementi, (fibra + resina) costituiscono il materiale composito che è caratterizzato da elevate prestazioni meccaniche e leggerezza.\nPer garantire il massimo delle performance strutturali dei componenti, eseguiamo i trattamenti termici di post-cura in forno.",
+    "id": 53,
+    "type": "pages"
+  },
+  {
+    "key": "carbon",
+    "lang": "en",
+    "path": "/en/services/carbon/",
+    "original": "/en/services/carbon/",
+    "label": "Carbon",
+    "body": "Carbon fiber is a material that comes in the form of fabric with a warp and weft structure.\nAt Yacht Design, this material is processed using the infusion technique and impregnated with vinyl ester or epoxy resins. The combination of these two elements (fiber + resin) creates a composite material characterized by high mechanical performance and lightness.\nTo ensure the highest structural performance of the components, we carry out post-curing thermal treatments in an oven.",
+    "id": 283,
+    "type": "pages"
+  },
+  {
+    "key": "carbon",
+    "lang": "es",
+    "path": "/es/servicios/carbono/",
+    "original": "/es/servicios/carbono/",
+    "label": "Carbono",
+    "body": "La fibra de carbono es un material que se presenta en forma de tejido con una estructura de trama y urdimbre.\nEn Yacht Design, este material se trabaja mediante la técnica de infusión e impregnado con resinas de viniléster o epoxi. La combinación de estos dos elementos (fibra + resina) da lugar a un material compuesto caracterizado por un alto rendimiento mecánico y ligereza.\nPara garantizar el máximo rendimiento estructural de los componentes, realizamos tratamientos térmicos de post-curado en horno.",
+    "id": 284,
+    "type": "pages"
+  },
+  {
+    "key": "carbon",
+    "lang": "fr",
+    "path": "/fr/services-fr/carbone/",
+    "original": "/fr/services-fr/carbone/",
+    "label": "Carbone",
+    "body": "La fibre de carbone est un matériau qui se présente sous forme de tissu avec une structure de trame et de chaîne.\nChez Yacht Design, ce matériau est travaillé avec la technique de l’infusion et imprégné de résines vinylester ou époxy. L’union de ces deux éléments (fibre + résine) forme un matériau composite caractérisé par des performances mécaniques élevées et une grande légèreté.\nPour garantir les meilleures performances structurelles des composants, nous réalisons des traitements thermiques de post-cuisson en four.",
+    "id": 285,
+    "type": "pages"
+  },
+  {
+    "key": "infusion",
+    "lang": "it",
+    "path": "/servizi/infusione/",
+    "original": "/servizi/infusione/",
+    "label": "Infusione",
+    "body": "Il metodo di stratificazione a infusione sottovuoto è oggi considerato come una delle tecniche più avanzate per la costruzione di scafi in vetroresina assieme al pre-preg ed è adottato dai migliori cantieri navali a livello mondiale. Questo processo garantisce un elevato controllo della qualità del manufatto , riducendo al minimo la presenza di bolle d’aria e ottimizzando l’impregnazione delle fibre con la resina.\nUno dei principali vantaggi di questa tecnologia è la distribuzione omogenea della resina , che consente di ottenere una struttura più leggera e resistente rispetto ai metodi tradizionali. La perfetta proporzione tra fibra e resina, mantenuta costante in ogni punto della costruzione, migliora le prestazioni meccaniche del manufatto. Inoltre, il processo di infusione sottovuoto riduce notevolmente gli sprechi di materiale e le emissioni di sostanze volatili, rendendolo una soluzione più ecologica e sostenibile rispetto ad altre tecniche di laminazione.\nGrazie a questi benefici, l’infusione sottovuoto si è affermata come lo standard di riferimento per la produzione di imbarcazioni ad alte prestazioni , confermando il suo ruolo chiave nell’evoluzione della cantieristica navale moderna.\nLeggi l’approfondimento",
+    "id": 54,
+    "type": "pages"
+  },
+  {
+    "key": "infusion",
+    "lang": "en",
+    "path": "/en/services/infusion/",
+    "original": "/en/services/infusion/",
+    "label": "Infusion",
+    "body": "The vacuum infusion layering method is now considered one of the most advanced techniques for fiberglass hull construction , alongside pre-preg, and is adopted by the world’s leading shipyards. This process ensures a high level of quality control over the final product , minimizing the presence of air bubbles and optimizing the impregnation of fibers with resin.\nOne of the main advantages of this technology is the homogeneous distribution of resin , which allows for a lighter and more resistant structure compared to traditional methods. The perfect ratio between fiber and resin, maintained consistently throughout the entire construction, enhances the mechanical performance of the final product.\nAdditionally, the vacuum infusion process significantly reduces material waste and volatile emissions, making it a more eco-friendly and sustainable solution compared to other lamination techniques.\nThanks to these benefits, vacuum infusion has become the benchmark standard for high-performance boat production , confirming its key role in the evolution of modern shipbuilding.\nRead the in-depth article",
+    "id": 286,
+    "type": "pages"
+  },
+  {
+    "key": "infusion",
+    "lang": "es",
+    "path": "/es/servicios/infusion/",
+    "original": "/es/servicios/infusion/",
+    "label": "Infusión",
+    "body": "El método de estratificación por infusión al vacío se considera hoy en día una de las técnicas más avanzadas para la construcción de cascos de fibra de vidrio , junto con el pre-preg, y es adoptado por los principales astilleros del mundo. Este proceso garantiza un alto control de calidad del producto final , minimizando la presencia de burbujas de aire y optimizando la impregnación de las fibras con la resina.\nUna de las principales ventajas de esta tecnología es la distribución homogénea de la resina , lo que permite obtener una estructura más ligera y resistente en comparación con los métodos tradicionales. La proporción perfecta entre fibra y resina, mantenida constante en cada punto de la construcción, mejora el rendimiento mecánico del producto final.\nAdemás, el proceso de infusión al vacío reduce significativamente el desperdicio de material y las emisiones de sustancias volátiles, convirtiéndolo en una solución más ecológica y sostenible en comparación con otras técnicas de laminación.\nGracias a estos beneficios, la infusión al vacío se ha consolidado como el estándar de referencia para la producción de embarcaciones de alto rendimiento , confirmando su papel clave en la evolución de la industria naval moderna.\nLeer más",
+    "id": 287,
+    "type": "pages"
+  },
+  {
+    "key": "infusion",
+    "lang": "fr",
+    "path": "/fr/services-fr/infusion/",
+    "original": "/fr/services-fr/infusion/",
+    "label": "Infusion",
+    "body": "La méthode de stratification par infusion sous vide est aujourd’hui considérée comme l’une des techniques les plus avancées pour la construction de coques en fibre de verre , aux côtés du pré-imprégné, et est adoptée par les meilleurs chantiers navals du monde. Ce procédé garantit un contrôle de qualité élevé du produit fini , minimisant la présence de bulles d’air et optimisant l’imprégnation des fibres avec la résine.\nL’un des principaux avantages de cette technologie est la distribution homogène de la résine , qui permet d’obtenir une structure plus légère et plus résistante par rapport aux méthodes traditionnelles. Le parfait équilibre entre la fibre et la résine, maintenu constant à chaque étape de la construction, améliore les performances mécaniques du produit final.\nDe plus, le processus d’infusion sous vide réduit considérablement le gaspillage de matériaux et les émissions de substances volatiles, en faisant une solution plus écologique et durable par rapport aux autres techniques de stratification.\nGrâce à ces avantages, l’infusion sous vide s’est imposée comme la norme de référence pour la production de bateaux haute performance , confirmant son rôle clé dans l’évolution de l’industrie navale moderne.\nEn savoir plus",
+    "id": 288,
+    "type": "pages"
+  },
+  {
+    "key": "painting",
+    "lang": "it",
+    "path": "/servizi/verniciatura/",
+    "original": "/servizi/verniciatura/",
+    "label": "Verniciatura",
+    "body": "L’ultima fase del nostro processo produttivo è la verniciatura , un passaggio essenziale per conferire al manufatto un aspetto estetico impeccabile. Offriamo un’ampia gamma di tonalità e finiture, personalizzabili in base alle esigenze del cliente, con soluzioni che spaziano dalle superfici lucide e brillanti a quelle opache e satinate.\nLe nostre cabine di verniciatura sono progettate per ospitare imbarcazioni fino ai 70 piedi , garantendo un ambiente controllato che assicura un’applicazione uniforme e priva di imperfezioni.\nDimensioni delle nostre strutture:\nCabina di verniciatura / Forno di cottura: 22 mt × 8 mt × 6 mt (fino a 90°)\nForno per verniciatura e post-cura di materiali compositi avanzati (pre-preg): 10 mt × 5 mt × 2,70 mt (fino a 130°)\nCabina di verniciatura/forno di cottura 18 mt x 6 mt x 5 mt (fino a 70°)\nForno di cottura 18 mt x 6 mt x 5 mt (fino a 70°)\nL’attenzione ai dettagli e la qualità dei nostri trattamenti di finitura ci permettono di offrire prodotti eccellenti , capaci di soddisfare anche le richieste più esigenti del settore nautico e industriale.\nLeggi l’approfondimento",
+    "id": 55,
+    "type": "pages"
+  },
+  {
+    "key": "painting",
+    "lang": "en",
+    "path": "/en/services/painting/",
+    "original": "/en/services/painting/",
+    "label": "Painting",
+    "body": "The final phase of our production process is painting , an essential step to give the finished product an impeccable aesthetic appearance. We offer a wide range of shades and finishes, customizable according to the client’s needs, with solutions ranging from glossy and shiny surfaces to matte and satin finishes.\nOur painting booths are designed to accommodate boats up to 70 feet, providing a controlled environment that ensures a uniform and flawless application.\nFacility dimensions:\nPainting booth / Curing oven: 22 m × 8 m × 6 m (up to 90°C)\nOven for painting and post-curing of advanced composite materials (pre-preg): 10 m × 5 m × 2.70 m (up to 130°C)\nPaint Booth/Baking Oven 18 m x 6 m x 5 m (up to 70°C)\nBaking Oven 18 m x 6 m x 5 m (up to 70°C)\nAttention to detail and the quality of our finishing treatments allow us to offer excellent products that meet even the most demanding requirements in the nautical and industrial sectors.\nRead the in-depth article",
+    "id": 295,
+    "type": "pages"
+  },
+  {
+    "key": "painting",
+    "lang": "es",
+    "path": "/es/servicios/pintura/",
+    "original": "/es/servicios/pintura/",
+    "label": "Pintura",
+    "body": "La fase final de nuestro proceso de producción es la pintura , un paso esencial para conferir al producto terminado un aspecto estético impecable. Ofrecemos una amplia gama de tonos y acabados, personalizables según las necesidades del cliente, con soluciones que van desde superficies brillantes y relucientes hasta acabados mates y satinados.\nNuestras cabinas de pintura están diseñadas para albergar embarcaciones de hasta 70 pies, garantizando un ambiente controlado que asegura una aplicación uniforme y sin imperfecciones.\nDimensiones de nuestras instalaciones:\nCabina de pintura / Horno de curado: 22 m × 8 m × 6 m (hasta 90°C)\nHorno para pintura y post-curado de materiales compuestos avanzados (pre-preg): 10 m × 5 m × 2,70 m (hasta 130°C)\nCabina de pintura/Horno de cocción 18 m x 6 m x 5 m (hasta 70°C)\nHorno de cocción 18 m x 6 m x 5 m (hasta 70°C)\nLa atención al detalle y la calidad de nuestros tratamientos de acabado nos permiten ofrecer productos excelentes, capaces de satisfacer incluso las demandas más exigentes de los sectores náutico e industrial.\nLeer más",
+    "id": 296,
+    "type": "pages"
+  },
+  {
+    "key": "painting",
+    "lang": "fr",
+    "path": "/fr/services-fr/peinture/",
+    "original": "/fr/services-fr/peinture/",
+    "label": "Peinture",
+    "body": "La dernière phase de notre processus de production est la peinture , une étape essentielle pour donner au produit fini une apparence esthétique impeccable. Nous proposons une large gamme de teintes et de finitions, personnalisables selon les besoins du client, avec des solutions allant des surfaces brillantes et éclatantes aux finitions mates et satinées.\nNos cabines de peinture sont conçues pour accueillir des bateaux jusqu’à 70 pieds, garantissant un environnement contrôlé qui assure une application uniforme et sans imperfections.\nDimensions de nos installations :\nCabine de peinture / Four de cuisson : 22 m × 8 m × 6 m (jusqu’à 90°C)\nFour pour peinture et post-cuisson des matériaux composites avancés (pré-imprégnés) : 10 m × 5 m × 2,70 m (jusqu’à 130°C)\nCabine de peinture/Four de cuisson 18 m x 6 m x 5 m (jusqu’à 70°C)\nFour de cuisson 18 m x 6 m x 5 m (jusqu’à 70°C)\nL’attention aux détails et la qualité de nos traitements de finition nous permettent d’offrir des produits d’excellence, capables de satisfaire même les exigences les plus élevées des secteurs nautique et industriel.\nEn savoir plus",
+    "id": 297,
+    "type": "pages"
+  },
+  {
+    "key": "company",
+    "lang": "it",
+    "path": "/chi-siamo/",
+    "original": "/chi-siamo/",
+    "label": "Chi siamo",
+    "body": "Yacht Design offre servizi di alta qualità per le sue lavorazioni, grazie a tecnici esperti e qualificati.\nL’azienda si presenta sul mercato con clienti di prestigio quali Azimut, San Lorenzo, Cantiere del Pardo, Sacs, Bluegame e altri.\nSe l’era dell’informatica e della robotica ha profondamente mutato molte realtà, non va omesso il fatto che certe manualità artigiane restano tutt’ora preziose e insostituibili.\nLeggi il Company Profile",
+    "id": 6,
+    "type": "pages"
+  },
+  {
+    "key": "company",
+    "lang": "en",
+    "path": "/en/who-we-are/",
+    "original": "/en/who-we-are/",
+    "label": "Who We Are",
+    "body": "Yacht Design provides high-quality services thanks to its team of skilled and qualified technicians.\nThe company operates in the market with prestigious clients such as Azimut, San Lorenzo, Cantiere del Pardo, Sacs, Bluegame, and others.\nWhile the era of information technology and robotics has profoundly transformed many industries, it is important to recognize that certain artisanal skills remain valuable and irreplaceable.\nRead the Company Profile",
+    "id": 269,
+    "type": "pages"
+  },
+  {
+    "key": "company",
+    "lang": "es",
+    "path": "/es/quienes-somos/",
+    "original": "/es/quienes-somos/",
+    "label": "Quiénes Somos",
+    "body": "Yacht Design ofrece servicios de alta calidad gracias a su equipo de técnicos expertos y cualificados.\nLa empresa opera en el mercado con clientes de prestigio como Azimut, San Lorenzo, Cantiere del Pardo, Sacs, Bluegame y otros.\nSi bien la era de la informática y la robótica ha transformado profundamente muchas industrias, no se puede ignorar el hecho de que ciertas habilidades artesanales siguen siendo valiosas e insustituibles.",
+    "id": 270,
+    "type": "pages"
+  },
+  {
+    "key": "company",
+    "lang": "fr",
+    "path": "/fr/qui-sommes-nous/",
+    "original": "/fr/qui-sommes-nous/",
+    "label": "Qui Sommes-Nous",
+    "body": "Yacht Design offre des services de haute qualité grâce à son équipe de techniciens expérimentés et qualifiés.\nL’entreprise travaille avec des clients prestigieux tels qu’Azimut, San Lorenzo, Cantiere del Pardo, Sacs, Bluegame et d’autres.\nSi l’ère de l’informatique et de la robotique a profondément transformé de nombreuses industries, il ne faut pas oublier que certaines compétences artisanales restent précieuses et irremplaçables.",
+    "id": 271,
+    "type": "pages"
+  },
+  {
+    "key": "contact",
+    "lang": "it",
+    "path": "/contatti/",
+    "original": "/contatti/",
+    "label": "Contatti",
+    "body": "Siamo a tua disposizione per qualsiasi informazione o consulenza. Compila il form per fissare un incontro con la nostra azienda.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "contact",
+    "lang": "en",
+    "path": "/en/contacts/",
+    "original": "/en/contacts/",
+    "label": "Contacts",
+    "body": "We are at your disposal for any information or consultation. Fill out the form, and we will schedule a call or a meeting as soon as possible.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "contact",
+    "lang": "es",
+    "path": "/es/contacto/",
+    "original": "/es/contacto/",
+    "label": "Contacto",
+    "body": "Estamos a tu disposición para cualquier información o consulta. Rellena el formulario y programaremos una llamada o una reunión lo antes posible.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "contact",
+    "lang": "fr",
+    "path": "/fr/contact/",
+    "original": "/fr/contact/",
+    "label": "Contact",
+    "body": "Nous sommes à votre disposition pour toute information ou consultation. Remplissez le formulaire et nous organiserons un appel ou une rencontre dès que possible.",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "new",
+    "lang": "it",
+    "path": "/new-style/",
+    "original": "/new-style/",
+    "label": "New Style",
+    "body": "Everything start from a dream\nIl tuo progetto prende vita\nHai un’idea? Creiamo quello che tu hai disegnato.\nVuoi realizzare un tuo brand? Yacht Design possiede la struttura e tutte le tecnologie per realizzare il tuo progetto.\nPerchè new style\nNew Style è un servizio innovativo all’interno della nostra azienda. Il progredire dell’ esperienza e gli investimenti tecnologici degli ultimi anni ci hanno permesso di ampliare le nostre possibilità di collaborazione con i clienti.\nDiamo forma concreta alla tua idea\nSia che si tratti di un componente nautico, di un oggetto di design o di un prodotto personalizzato con il tuo brand, siamo il partner ideale per concretizzare la tua visione.\nGrazie alla nostra esperienza nella lavorazione della fibra di carbonio, vetroresina e altri materiali innovativi, possiamo realizzare manufatti su misura, garantendo qualità, precisione e attenzione ai dettagli.\nContattaci per scoprire come possiamo trasformare il tuo progetto in qualcosa di tangibile e unico.\nIl tuo sogno diventa realtà\nSia che si tratti di un componente nautico, di un oggetto di design o di un prodotto personalizzato con il tuo brand, siamo il partner ideale per concretizzare la tua visione.\nEvoluzione e progresso sono frutto di un sogno . La conoscenza è stata acquisita tramite l’esplorazione e la voglia di migliorare . Pionieri e sognatori sono coloro che hanno reso possibili le cose impossibili.\nIn YACHT DESIGN crediamo nello sviluppo della conoscenza e della tecnologia , ma il punto di partenza sono coloro che hanno un sogno e lo vogliono realizzare . Oggi siamo leader nella progettazione e sviluppo dei tuoi progetti : dal disegno alla realizzazione dello scafo, accompagniamo il cliente per costruire la realtà del suo sogno.\nSegui i progressi\nUna volta avviata la fase esecutiva del progetto, potrai seguire l’avanzamento dei lavori attraverso la tua area personale : foto, video e materiale descrittivo saranno sempre alla tua portata.\nPerché scegliere Modelleria Yacht Design?\nProcesso integrato e senza soluzione di continuità\nGestiamo ogni fase internamente, assicurando coerenza e qualità in ogni passaggio.\nTecnologie d’avanguardia\nUtilizziamo macchinari e software avanzati per ottimizzare il processo produttivo e garantire la massima precisione.\nEsperienza e specializzazione\nIl nostro team altamente qualificato è in grado di soddisfare le esigenze più complesse del settore nautico.\nCollaborazione efficace\nLa stretta cooperazione con Yacht Design ci permette di offrire una gestione completa del progetto.\nContattaci\nPer maggiori informazioni sui nostri servizi e per discutere delle tue esigenze specifiche, contattaci ai nostri recapiti:\nStrada Fornacino 121 / B 10040 – Leinì (TO)\n+39 011 19887170\ninfo@yachtdesignsrl.it\nProfilo Linkedin\nPagina Instagram",
+    "id": 10,
+    "type": "pages"
+  },
+  {
+    "key": "new",
+    "lang": "en",
+    "path": "/en/new-style-en/",
+    "original": "/en/new-style-en/",
+    "label": "New Style",
+    "body": "Everything start from a dream\nYour Project Comes to Life\nDo you have an idea? We bring your design to reality.\nDo you want to create your own brand? Yacht Design has the structure and all the technologies needed to bring your project to life.\nWhy New Style\nNew Style is an innovative service within our company. The progress of our experience and technological investments in recent years have allowed us to expand our collaboration opportunities with clients.\nWe give concrete shape to your idea\nWhether it is a nautical component, a design object, or a custom product with your brand, we are the ideal partner to bring your vision to life.\nThanks to our expertise in working with carbon fiber, fiberglass, and other innovative materials, we can create tailor-made products, ensuring quality, precision, and attention to detail.\nContact us to find out how we can transform your project into something tangible and unique.\nYour Dream Becomes Reality\nWhether it is a nautical component, a design object, or a custom product with your brand, we are the ideal partner to bring your vision to life.\nEvolution and progress are the result of a dream . Knowledge has been acquired through exploration and the desire to improve . Pioneers and dreamers are those who have made the impossible possible.\nAt YACHT DESIGN , we believe in the development of knowledge and technology , but the starting point is those who have a dream and want to make it come true . Today, we are leaders in the design and development of your projects: from drawing to hull construction , we guide our clients in turning their dreams into reality .\nFollow the Progress\nOnce the execution phase of your project begins, you will be able to track the progress through your personal area : photos, videos, and descriptive materials will always be at your fingertips.\nWhy choose Modelleria Yacht Design?\nIntegrated and seamless process\nWe manage every phase internally, ensuring consistency and quality at every step.\nCutting-edge technologies\nWe use advanced machinery and software to optimize the production process and ensure maximum precision.\nExperience and specialization\nOur highly qualified team is able to satisfy the most complex needs of the nautical sector.\nEffective collaboration\nClose cooperation with Yacht Design allows us to offer complete project management.\nContact us\nFor more information on our services and to discuss your specific needs, please contact us at:\nStrada Fornacino 121 / B 10040 – Leinì (TO) – Italy\n+39 011 19887170\ninfo@yachtdesignsrl.it\nLinkedin\nInstagram",
+    "id": 272,
+    "type": "pages"
+  },
+  {
+    "key": "new",
+    "lang": "es",
+    "path": "/es/new-style-es/",
+    "original": "/es/new-style-es/",
+    "label": "New Style",
+    "body": "Everything start from a dream\nTu Proyecto Cobra Vida\n¿Tienes una idea? Creamos lo que tú has diseñado.\n¿Quieres crear tu propia marca? Yacht Design cuenta con la estructura y todas las tecnologías necesarias para hacer realidad tu proyecto.\nPor qué New Style\nNew Style es un servicio innovador dentro de nuestra empresa. El progreso de nuestra experiencia y las inversiones tecnológicas en los últimos años nos han permitido ampliar nuestras oportunidades de colaboración con los clientes.\nDamos forma concreta a tu idea\nYa sea un componente náutico, un objeto de diseño o un producto personalizado con tu marca, somos el socio ideal para hacer realidad tu visión.\nGracias a nuestra experiencia en el trabajo con fibra de carbono, fibra de vidrio y otros materiales innovadores, podemos fabricar productos a medida, garantizando calidad, precisión y atención al detalle.\nContáctanos para descubrir cómo podemos transformar tu proyecto en algo tangible y único.\nTu Sueño Se Hace Realidad\nYa sea un componente náutico, un objeto de diseño o un producto personalizado con tu marca, somos el socio ideal para hacer realidad tu visión.\nLa evolución y el progreso son el fruto de un sueño . El conocimiento se ha adquirido a través de la exploración y el deseo de mejorar . Los pioneros y soñadores son quienes han hecho posible lo imposible.\nEn YACHT DESIGN , creemos en el desarrollo del conocimiento y la tecnología , pero el punto de partida son aquellos que tienen un sueño y quieren hacerlo realidad . Hoy somos líderes en el diseño y desarrollo de tus proyectos: desde el boceto hasta la construcción del casco, acompañamos al cliente para construir la realidad de su sueño .\nSigue los Progresos\nUna vez iniciada la fase ejecutiva del proyecto, podrás seguir el avance del trabajo a través de tu área personal : fotos, videos y material descriptivo estarán siempre a tu alcance.\n¿Por qué elegir Modelleria Yacht Design?\nProceso integrado y sin fisuras\nGestionamos cada fase internamente, garantizando consistencia y calidad en cada paso.\nTecnologías de vanguardia\nUtilizamos maquinaria y software avanzados para optimizar el proceso de producción y garantizar la máxima precisión.\nExperiencia y especialización\nNuestro equipo altamente cualificado es capaz de satisfacer las necesidades más complejas del sector náutico.\nColaboración eficaz\nLa estrecha colaboración con Yacht Design nos permite ofrecer una gestión completa del proyecto.\nContáctanos\nPara obtener más información sobre nuestros servicios y analizar sus necesidades específicas, contáctenos en:\nStrada Fornacino 121 / B 10040 – Leinì (TO) – Italy\n+39 011 19887170\ninfo@yachtdesignsrl.it\nLinkedin\nInstagram",
+    "id": 273,
+    "type": "pages"
+  },
+  {
+    "key": "new",
+    "lang": "fr",
+    "path": "/fr/new-style-fr/",
+    "original": "/fr/new-style-fr/",
+    "label": "New Style",
+    "body": "Everything start from a dream\nVotre Projet Prend Vie\nVous avez une idée ? Nous créons ce que vous avez dessiné.\nVous souhaitez créer votre propre marque? Yacht Design dispose de la structure et de toutes les technologies nécessaires pour donner vie à votre projet.\nPourquoi New Style\nNew Style est un service innovant au sein de notre entreprise. L’évolution de notre expérience et les investissements technologiques de ces dernières années nous ont permis d’élargir nos possibilités de collaboration avec nos clients.\nNous donnons une forme concrète à votre idée\nQu’il s’agisse d’un composant nautique, d’un objet design ou d’un produit personnalisé avec votre marque, nous sommes le partenaire idéal pour concrétiser votre vision.\nGrâce à notre expertise dans le travail de la fibre de carbone, de la fibre de verre et d’autres matériaux innovants, nous réalisons des pièces sur mesure, garantissant qualité, précision et souci du détail.\nContactez-nous pour découvrir comment nous pouvons transformer votre projet en quelque chose de tangible et d’unique.\nVotre Rêve Devient Réalité\nQu’il s’agisse d’un composant nautique, d’un objet design ou d’un produit personnalisé avec votre marque, nous sommes le partenaire idéal pour concrétiser votre vision.\nL’ Evoluzione et le Evoluzione sont le fruit d’un Evoluzione . La Evoluzione s’est acquise par l’ Evoluzione et le désir de s’améliorer . Les pionniers et les rêveurs sont ceux qui ont rendu possible l’impossible.\nChez YACHT DESIGN , nous croyons au développement des connaissances et des technologies , mais le point de départ reste ceux qui ont un rêve et veulent le réaliser . Aujourd’hui, nous sommes leaders dans la conception et le développement de vos projets : du dessin à la construction de la coque, nous accompagnons nos clients pour transformer leur rêve en réalité .\nSuivez les Progrès\nUne fois la phase d’exécution du projet lancée, vous pourrez suivre l’avancement des travaux via votre espace personnel : photos, vidéos et documents descriptifs seront toujours à votre disposition.\nPourquoi choisir Modelleria Yacht Design ?\nProcessus intégré et transparent\nNous gérons chaque phase en interne, garantissant cohérence et qualité à chaque étape.\nTechnologies de pointe\nNous utilisons des machines et des logiciels de pointe pour optimiser le processus de production et garantir une précision maximale.\nExpérience et spécialisation\nNotre équipe hautement qualifiée est en mesure de satisfaire les besoins les plus complexes du secteur nautique.\nCollaboration efficace\nUne étroite collaboration avec Yacht Design nous permet d’offrir une gestion complète du projet.\nContactez-nous\nPour plus d’informations sur nos services et pour discuter de vos besoins spécifiques, veuillez nous contacter à:\nStrada Fornacino 121 / B 10040 – Leinì (TO) – Italy\n+39 011 19887170\ninfo@yachtdesignsrl.it\nLinkedin\nInstagram",
+    "id": 274,
+    "type": "pages"
+  },
+  {
+    "key": "models",
+    "lang": "it",
+    "path": "/modelleria/",
+    "original": "/modelleria/",
+    "label": "Modelleria Yacht Design",
+    "body": "Chi siamo\nModelleria Yacht Design è una realtà all’avanguardia nella realizzazione di modelli su larga scala e nella creazione di stampi in vetroresina per la fabbricazione di imbarcazioni da diporto di lusso. Grazie all’adozione di tecnologie innovative e a un team altamente qualificato, offriamo soluzioni su misura per i produttori di yacht, curando ogni fase del processo produttivo con precisione e attenzione ai dettagli.\nLa nostra missione\nCi impegniamo a supportare i nostri clienti nella realizzazione di prodotti nautici di alta qualità, garantendo un servizio completo che va dalla progettazione alla realizzazione finale. La nostra visione si concentra sull’ottimizzazione dei tempi di produzione e sulla qualità dei risultati.\nIl nostro flusso di lavoro\nProgettato per garantire un controllo completo su ogni fase, dalla ricezione delle specifiche iniziali alla consegna del prodotto finito. Tutti i passaggi sono gestiti internamente, senza subappalti, per offrire la massima coerenza e precisione. Di seguito viene illustrato il flusso di lavoro che seguiamo con ogni cliente:\nRicezione delle specifiche del prodotto finale Il processo ha inizio con la ricezione delle matematiche del prodotto finale fornite dal cliente. Questi dati costituiscono la base per la progettazione.\nProgettazione e programmazione dei percorsi di fresatura Il nostro ufficio tecnico definisce le fasi di progetto, prima per il modello e a seguire per lo stampo, inclusi i dettagli per i completamenti necessari. Utilizzando software avanzati (CAM Tebis, Rhino3D e Aspire), ottimizziamo i percorsi di fresatura per garantire un processo produttivo efficiente e senza errori.\nPreparazione dei materiali In parallelo, il reparto di carpenteria metallica si occupa della progettazione e della successiva realizzazione del telaio di supporto per il modello prima e lo stampo poi. Contestualmente viene tagliato il polistirolo tramite il nostro sistema CNC a filo caldo e assemblato per creare le masse pronte per la fresatura.\nFresatura del modello Le masse di polistirolo vengono quindi lavorate sotto spessore utilizzando la fresa CNC a 5 assi CMS, (campo di lavoro fino a 30 metri), a seguire applicazione pasta epossidica e successiva fresatura della medesima a geometria nominale.\nAssemblaggio e laminazione Una volta completata la fresatura, il modello viene quindi steccato e carrozzato. A seguire, la fase di laminazione stampo.\nTecnologie e capacità produttiva\nModelleria Yacht Design dispone di una struttura di 6.000 metri quadrati, suddivisa in reparti specializzati che operano in sinergia per garantire il massimo della qualità e dell’efficienza. I principali reparti operativi sono:\nCarpenteria metallica\nFresatura CNC\nUfficio tecnico di progettazione\nIl nostro team di esperti progettisti e ingegneri supporta i clienti nella creazione di soluzioni personalizzate, assicurando che ogni fase del progetto risponda perfettamente alle specifiche tecniche ed estetiche richieste.\nCollaborazione con Yacht Design\nPer offrire un servizio completo e altamente qualificato, Modelleria Yacht Design collabora strettamente con Yacht Design, una divisione specializzata nella lavorazione di manufatti in vetroresina.\nLa sinergia tra le due aziende consente di gestire l’intero processo, dalla progettazione iniziale fino alla realizzazione finale del prodotto, completato con verniciature professionali di alta qualità.\nPerché scegliere Modelleria Yacht Design?\nProcesso integrato e senza soluzione di continuità\nGestiamo ogni fase internamente, assicurando coerenza e qualità in ogni passaggio.\nTecnologie d’avanguardia\nUtilizziamo macchinari e software avanzati per ottimizzare il processo produttivo e garantire la massima precisione.\nEsperienza e specializzazione\nIl nostro team altamente qualificato è in grado di soddisfare le esigenze più complesse del settore nautico.\nCollaborazione efficace\nLa stretta cooperazione con Yacht Design ci permette di offrire una gestione completa del progetto.",
+    "id": 9,
+    "type": "pages"
+  },
+  {
+    "key": "models",
+    "lang": "en",
+    "path": "/en/model-making/",
+    "original": "/en/model-making/",
+    "label": "Model Making",
+    "body": "Who We Are\nModelleria Yacht Design is a cutting-edge company specializing in the large-scale production of models and fiberglass mold creation for luxury yacht manufacturing. By adopting innovative technologies and relying on a highly skilled team, we offer tailor-made solutions for yacht manufacturers, ensuring precision and attention to detail throughout every stage of the production process.\nOur mission\nWe are committed to supporting our clients in the development of high-quality nautical products, providing a complete service from design to final production. Our vision focuses on optimizing production time and ensuring the highest quality results.\nOur Workflow\nDesigned to ensure complete control over every phase, from receiving initial specifications to delivering the finished product. Every step is managed in-house, with no subcontracting, to guarantee maximum consistency and precision. Below is the workflow we follow with each client:\nReceiving the Final Product Specifications The process begins with the reception of the final product’s mathematical models provided by the client. These data serve as the foundation for the design phase.\nDesign and Milling Path Programming Our technical office defines the project phases, first for the model and then for the mold, including details for the necessary finishing touches. Using advanced software (CAM Tebis, Rhino3D, and Aspire), we optimize milling paths to ensure an efficient and error-free production process.\nMaterial Preparation Simultaneously, the metal carpentry department designs and manufactures the support frame, first for the model and then for the mold. At the same time, polystyrene is cut using our CNC hot-wire system and assembled to create the masses ready for milling.\nModel Milling The polystyrene masses are then milled under thickness using the CMS 5-axis CNC milling machine (with a working range of up to 30 meters), followed by the application of epoxy paste and a subsequent milling process to achieve nominal geometry.\nAssembly and Lamination Once milling is complete, the model is stiffened and coated. The next step is the mold lamination phase.\nTechnologies and Production Capabilities\nTechnologies and Production Capabilities\nModelleria Yacht Design has a 6,000-square-meter facility divided into specialized departments that work in synergy to ensure maximum quality and efficiency. Our main operational departments include:\n• Metal carpentry • CNC milling • Technical design office\nOur team of expert designers and engineers assists clients in developing customized solutions, ensuring that each project phase meets the required technical and aesthetic specifications.\nCollaboration with Yacht Design\nTo provide a comprehensive and highly specialized service, Modelleria Yacht Design works closely with Yacht Design, a division specializing in fiberglass manufacturing.\nThe synergy between the two companies enables us to manage the entire process, from the initial design to the final realization of the product, complete with high-quality professional painting.\nWhy choose Modelleria Yacht Design?\nIntegrated and seamless process\nWe manage every phase internally, ensuring consistency and quality at every step.\nCutting-edge technologies\nWe use advanced machinery and software to optimize the production process and ensure maximum precision.\nExperience and specialization\nOur highly qualified team is able to satisfy the most complex needs of the nautical sector.\nEffective collaboration\nClose cooperation with Yacht Design allows us to offer complete project management.",
+    "id": 257,
+    "type": "pages"
+  },
+  {
+    "key": "models",
+    "lang": "es",
+    "path": "/es/modeleria/",
+    "original": "/es/modeleria/",
+    "label": "Modelería",
+    "body": "Quiénes Somos\nModelleria Yacht Design es una empresa innovadora especializada en la producción a gran escala de modelos y en la creación de moldes de fibra de vidrio para la fabricación de yates de lujo. Gracias a la adopción de tecnologías innovadoras y a un equipo altamente cualificado, ofrecemos soluciones personalizadas para fabricantes de yates, asegurando precisión y atención al detalle en cada fase del proceso de producción.\nNuestra Misión\nNos comprometemos a apoyar a nuestros clientes en la creación de productos náuticos de alta calidad, garantizando un servicio completo que abarca desde el diseño hasta la producción final. Nuestra visión se centra en la optimización del tiempo de producción y la calidad de los resultados.\nNuestro Flujo de Trabajo\nDiseñado para garantizar un control total en cada fase, desde la recepción de las especificaciones iniciales hasta la entrega del producto final. Todos los pasos se gestionan internamente, sin subcontrataciones, para ofrecer la máxima coherencia y precisión. A continuación, se detalla el flujo de trabajo que seguimos con cada cliente:\nRecepción de las Especificaciones del Producto Final El proceso comienza con la recepción de los modelos matemáticos del producto final proporcionados por el cliente. Estos datos constituyen la base para la fase de diseño.\nDiseño y Programación de Rutas de Fresado Nuestra oficina técnica define las fases del proyecto, primero para el modelo y luego para el molde, incluyendo los detalles para los acabados necesarios. Utilizando software avanzado (CAM Tebis, Rhino3D y Aspire), optimizamos las rutas de fresado para garantizar un proceso productivo eficiente y sin errores.\nPreparación de Materiales En paralelo, el departamento de carpintería metálica diseña y fabrica el bastidor de soporte, primero para el modelo y luego para el molde. Al mismo tiempo, se corta el poliestireno mediante nuestro sistema CNC de hilo caliente y se ensambla para crear las masas listas para el fresado.\nFresado del Modelo Las masas de poliestireno se mecanizan con una fresadora CNC de 5 ejes CMS (con un área de trabajo de hasta 30 metros), seguido de la aplicación de pasta epoxi y un fresado posterior para lograr la geometría nominal.\nEnsamblaje y Laminación Una vez finalizado el fresado, el modelo se refuerza y se reviste. A continuación, se lleva a cabo la fase de laminación del molde.\nTecnologías y Capacidades de Producción\nModelleria Yacht Design cuenta con una instalación de 6.000 metros cuadrados, dividida en departamentos especializados que trabajan en sinergia para garantizar la máxima calidad y eficiencia. Nuestros principales departamentos operativos son:\n• Carpintería metálica • Fresado CNC • Oficina técnica de diseño\nNuestro equipo de diseñadores e ingenieros expertos apoya a los clientes en la creación de soluciones personalizadas, asegurando que cada fase del proyecto cumpla con las especificaciones técnicas y estéticas requeridas.\nColaboración con Yacht Design\nPara ofrecer un servicio completo y altamente especializado, Modelleria Yacht Design colabora estrechamente con Yacht Design, una división especializada en la fabricación de piezas de fibra de vidrio.\nLa sinergia entre ambas empresas permite gestionar todo el proceso, desde el diseño inicial hasta la realización final del producto, con acabados de pintura profesional de alta calidad.\n¿Por qué elegir Modelleria Yacht Design?\nProceso integrado y sin fisuras\nGestionamos cada fase internamente, garantizando consistencia y calidad en cada paso.\nTecnologías de vanguardia\nUtilizamos maquinaria y software avanzados para optimizar el proceso de producción y garantizar la máxima precisión.\nExperiencia y especialización\nNuestro equipo altamente cualificado es capaz de satisfacer las necesidades más complejas del sector náutico.\nColaboración eficaz\nLa estrecha colaboración con Yacht Design nos permite ofrecer una gestión completa del proyecto.",
+    "id": 258,
+    "type": "pages"
+  },
+  {
+    "key": "models",
+    "lang": "fr",
+    "path": "/fr/modelisme-naval/",
+    "original": "/fr/modelisme-naval/",
+    "label": "Modélisme naval",
+    "body": "Qui Nous Sommes\nModelleria Yacht Design est une entreprise innovante spécialisée dans la production à grande échelle de modèles et la création de moules en fibre de verre pour la fabrication de yachts de luxe. Grâce à l’adoption de technologies innovantes et à une équipe hautement qualifiée, nous proposons des solutions sur mesure aux fabricants de yachts, garantissant précision et attention aux détails à chaque étape du processus de production.\nNotre Mission\nNous nous engageons à accompagner nos clients dans la réalisation de produits nautiques de haute qualité, en garantissant un service complet, de la conception à la production finale. Notre vision repose sur l’optimisation des délais de production et la qualité des résultats.\nNotre Processus de Travail\nConçu pour assurer un contrôle total à chaque étape, de la réception des spécifications initiales à la livraison du produit fini. Toutes les étapes sont gérées en interne, sans sous-traitance, pour garantir la plus grande cohérence et précision. Voici le processus de travail suivi avec chaque client:\nRéception des spécifications du produit final Le processus commence par la réception des modèles mathématiques du produit final fournis par le client. Ces données constituent la base de la conception.\nConception et programmation des parcours de fraisage Notre bureau technique définit les phases du projet, d’abord pour le modèle, puis pour le moule, en incluant tous les détails nécessaires aux finitions. En utilisant des logiciels avancés (CAM Tebis, Rhino3D et Aspire), nous optimisons les parcours de fraisage afin de garantir un processus de production efficace et sans erreur.\nPréparation des matériaux En parallèle, le département de menuiserie métallique se charge de la conception et de la réalisation du cadre de support, d’abord pour le modèle, puis pour le moule. Simultanément, le polystyrène est découpé à l’aide de notre système CNC à fil chaud, puis assemblé pour créer les blocs prêts pour le fraisage.\nFraisage du modèle Les blocs de polystyrène sont ensuite usinés en sous-épaisseur à l’aide de la fraiseuse CNC 5 axes CMS (avec un champ de travail pouvant atteindre 30 mètres), suivis de l’application d’une pâte époxy et d’un nouveau fraisage afin d’obtenir la géométrie nominale.\nAssemblage et stratification Une fois le fraisage terminé, le modèle est renforcé et préparé pour la finition. Ensuite, la phase de stratification du moule est réalisée.\nTechnologies et capacité de production\nModelleria Yacht Design dispose d’une installation de 6 000 mètres carrés, divisée en départements spécialisés qui travaillent en synergie afin de garantir une qualité et une efficacité maximales. Nos principaux départements opérationnels sont :\n• Menuiserie métallique • Fraisage CNC • Bureau technique de conception\nNotre équipe d’experts, designers et ingénieurs, accompagne les clients dans la création de solutions sur mesure, en veillant à ce que chaque phase du projet réponde parfaitement aux spécifications techniques et esthétiques requises.\nCollaboration avec Yacht Design\nAfin d’offrir un service complet et hautement qualifié, Modelleria Yacht Design collabore étroitement avec Yacht Design, une division spécialisée dans le traitement des pièces en fibre de verre.\nLa synergie entre les deux entreprises permet de gérer l’ensemble du processus, de la conception initiale à la réalisation finale du produit, avec des finitions de peinture professionnelle de haute qualité.\nPourquoi choisir Modelleria Yacht Design ?\nProcessus intégré et transparent\nNous gérons chaque phase en interne, garantissant cohérence et qualité à chaque étape.\nTechnologies de pointe\nNous utilisons des machines et des logiciels de pointe pour optimiser le processus de production et garantir une précision maximale.\nExpérience et spécialisation\nNotre équipe hautement qualifiée est en mesure de satisfaire les besoins les plus complexes du secteur nautique.\nCollaboration efficace\nUne étroite collaboration avec Yacht Design nous permet d’offrir une gestion complète du projet.",
+    "id": 259,
+    "type": "pages"
+  },
+  {
+    "key": "seats",
+    "lang": "it",
+    "path": "/selleria-nautica/",
+    "original": "/yacht-design-sedlery-division/",
+    "label": "Selleria nautica",
+    "body": "L’Arte della Navigazione su Misura: L’Eccellenza dei Nostri Sedili Nautici\nNel mondo della nautica di lusso, ogni dettaglio racconta una storia di passione, prestazioni e stile inconfondibile. Progettiamo e realizziamo sedili nautici su misura dove la maestria dell’artigianalità italiana incontra l’innovazione tecnologica più avanzata, trasformando ogni momento di navigazione in un’esperienza sensoriale straordinaria.\nI nostri sedili superano il concetto di semplice arredo: sono vere e proprie opere d’arte ingegneristiche. Pensati per soddisfare i desideri dei proprietari più esigenti e le specifiche dei cantieri navali più prestigiosi, combinano un design sofisticato a soluzioni ergonomiche d’avanguardia per garantire il massimo comfort anche durante le lunghe traversate.\nEccellenza Artigianale e Materiali Prestigiosi\nOgni sedile è il risultato di un’attenzione maniacale per i dettagli. Selezioniamo solo i materiali più pregiati , come pelli trattate per l’ambiente marino, tessuti tecnici resistenti ai raggi UV e all’acqua salata, e strutture in acciaio inossidabile o alluminio di grado aerospaziale. La nostra maestria artigianale garantisce non solo una bellezza ineguagliabile, ma anche una durata e una resistenza eccezionali nel tempo.\nSoluzioni su Misura per le Tue Esigenze\nSappiamo che ogni yacht è unico. Per questo, offriamo un servizio di progettazione e personalizzazione completa . Dalla scelta del design alle finiture, dai colori ai meccanismi di regolazione, ogni aspetto dei nostri sedili può essere modellato in base alle tue preferenze e alle specifiche tecniche della tua imbarcazione. Collaboriamo con i più rinomati designer e architetti navali per trasformare le tue visioni in realtà.\nComfort e Sicurezza al Primo Posto Il comfort non è un optional. I nostri sedili sono ergonomicamente progettati per offrire il massimo supporto durante la navigazione, riducendo l’affaticamento anche nei viaggi più lunghi.\nStabilità e sicurezza di alto livello I meccanismi di ammortizzazione avanzati assorbono le vibrazioni e gli urti, garantendo una stabilità superiore. La sicurezza è integrata nel design, con sistemi di fissaggio robusti e conformi ai più severi standard nautici.\nSedili realizzati a mano La nostra filosofia si fonda su due pilastri: l’artigianato e l’innovazione. Ogni sedile è realizzato a mano da esperti artigiani, che tramandano tecniche di lavorazione della pelle e dei tessuti.\nPelli e Tessuti Marini Utilizziamo pelli di prima scelta, trattate con procedimenti speciali per resistere alla salsedine, ai raggi UV e all’umidità, senza perdere la loro morbidezza e lucentezza. I nostri tessuti tecnici, come il Sunbrella® o il Silvertex®, sono idrorepellenti, antimacchia e facili da pulire, perfetti per l’ambiente marino.\nPerché scegliere Selleria Yacht Design?\nProcesso integrato e senza soluzione di continuità\nGestiamo ogni fase internamente, assicurando coerenza e qualità in ogni passaggio.\nTecnologie d’avanguardia\nUtilizziamo macchinari e software avanzati per ottimizzare il processo produttivo e garantire la massima precisione.\nEsperienza e specializzazione\nIl nostro team altamente qualificato è in grado di soddisfare le esigenze più complesse del settore nautico.\nCollaborazione efficace\nLa stretta cooperazione con Yacht Design ci permette di offrire una gestione completa del progetto.",
+    "id": 787,
+    "type": "pages"
+  },
+  {
+    "key": "seats",
+    "lang": "en",
+    "path": "/en/custom-marine-seating/",
+    "original": "/en/yacht-design-seats-division-en/",
+    "label": "Marine upholstery",
+    "body": "Tailor-made marine seats: combining craftsmanship and innovation\nWe design and manufacture bespoke nautical seats, where Italian craftsmanship meets technological innovation to deliver a true luxury boating experience. Our seats are not mere furnishings, but genuine works of art — crafted to withstand the challenges of the open sea and elevate the aesthetic of every vessel.\nCraftsmanship Excellence and Prestigious Materials\nEach seat is the result of meticulous attention to detail. We select only the finest materials — such as leathers treated for marine environments, technical fabrics resistant to UV rays and saltwater, and structures made of stainless steel or aerospace-grade aluminum. Our artisanal mastery ensures not only unmatched beauty, but also exceptional durability and long-lasting performance .\nTailor-Made Solutions for Your Needs\nWe know that every yacht is unique. That’s why we offer a fully bespoke design and customization service . From the choice of design and finishes to colors and adjustment mechanisms, every aspect of our seats can be shaped according to your preferences and the technical specifications of your vessel. We collaborate with the most renowned designers and naval architects to turn your vision into reality.\nWhere Comfort and Safety Come First Comfort is not an option. Our seats are ergonomically designed to provide maximum support while cruising, reducing fatigue even during the longest journeys.\nHigh-Level Stability and Safety Advanced damping mechanisms absorb vibrations and shocks, ensuring superior stability. Safety is built into the design, with robust fastening systems that comply with the strictest maritime standards.\nHandmade Seats Our philosophy is built on two pillars: craftsmanship and innovation. Each seat is handcrafted by skilled artisans who carry forward time-honored techniques in leather and fabric work.\nMarine-Grade Leathers and Fabrics We use premium leathers, treated with special processes to withstand saltwater, UV rays, and humidity, without losing their softness and luster. Our technical fabrics, such as Sunbrella® and Silvertex®, are water-repellent, stain-resistant, and easy to clean — perfectly suited for the marine environment.\nWhy Choose Selleria Yacht Design?\nA Fully Integrated, Seamless Process\nWe manage every stage in-house, ensuring consistency and quality at every step.\nState-of-the-Art Technologies\nWe use advanced machinery and software to optimize the production process and ensure the highest level of precision.\nUnmatched Experience and Expertise\nOur highly qualified team is dedicated to addressing even the most intricate requirements of the yachting sector.\nSeamless Collaboration\nClose collaboration with Yacht Design allows us to offer comprehensive project management.",
+    "id": 786,
+    "type": "pages"
+  },
+  {
+    "key": "seats",
+    "lang": "es",
+    "path": "/es/tapiceria-nautica/",
+    "original": "/es/division-de-asientos-para-yates-de-diseno/",
+    "label": "Tapicería náutica",
+    "body": "Asientos náuticos personalizados: tradición artesanal e innovación\nDiseñamos y fabricamos asientos náuticos a medida, donde la artesanía italiana se encuentra con la innovación tecnológica para ofrecer una experiencia de navegación de lujo. Nuestros asientos no son simples muebles, sino auténticas obras de arte, creadas para resistir los desafíos del mar abierto y realzar la estética de cada embarcación.\nArtesanía de Excelencia y Materiales de Prestigio\nCada asiento es el resultado de una atención minuciosa al detalle. Seleccionamos únicamente los materiales más exclusivos , como cueros tratados para el ambiente marino, tejidos técnicos resistentes a los rayos UV y al agua salada, y estructuras de acero inoxidable o aluminio de grado aeroespacial. Nuestra maestría artesanal garantiza no solo una belleza inigualable, sino también una durabilidad y resistencia excepcionales a lo largo del tiempo .\nSoluciones Personalizadas según Tus Necesidades\nSabemos que cada yate es único. Por ello, ofrecemos un servicio completo de diseño y personalización . Desde la elección del diseño hasta los acabados, pasando por los colores y los mecanismos de ajuste, cada aspecto de nuestros asientos puede adaptarse a tus preferencias y a las especificaciones técnicas de tu embarcación. Colaboramos con los diseñadores y arquitectos navales más renombrados para convertir tus ideas en realidad.\nComodidad y Seguridad Ante Todo La comodidad no es opcional. Nuestros asientos están diseñados ergonómicamente para ofrecer el máximo soporte durante la navegación, reduciendo la fatiga incluso en los viajes más largos.\nEstabilidad y Seguridad de Alto Nivel Los avanzados mecanismos de amortiguación absorben las vibraciones y los impactos, garantizando una estabilidad superior. La seguridad está integrada en el diseño, con sistemas de fijación robustos que cumplen con los estándares náuticos más exigentes.\nAsientos Hechos a Mano Nuestra filosofía se basa en dos pilares: la artesanía y la innovación. Cada asiento está hecho a mano por expertos artesanos que transmiten técnicas tradicionales de trabajo del cuero y los tejidos.\nCueros y Tejidos Náuticos Utilizamos cueros de primera calidad, tratados con procesos especiales para resistir la salinidad, los rayos UV y la humedad, sin perder su suavidad ni su brillo. Nuestros tejidos técnicos, como Sunbrella® o Silvertex®, son repelentes al agua, antimanchas y fáciles de limpiar, perfectos para el entorno marino.\n¿Por qué elegir Selleria Yacht Design?\nProceso Integral y Continuo\nManejamos todo el proceso internamente, garantizando coherencia y calidad en cada fase.\nTecnologías Innovadoras\nEmpleamos tecnología y software de última generación para optimizar la producción y asegurar una precisión excepcional.\nAmplia Experiencia y Especialización\nNuestro equipo de expertos altamente cualificados puede atender incluso las necesidades más exigentes del sector náutico.\nColaboración Fluida\nNuestra estrecha colaboración con Yacht Design nos permite proporcionar una gestión completa y sin fisuras del proyecto.",
+    "id": 763,
+    "type": "pages"
+  },
+  {
+    "key": "seats",
+    "lang": "fr",
+    "path": "/fr/sellerie-nautique/",
+    "original": "/fr/division-sieges-yacht-design/",
+    "label": "Sellerie nautique",
+    "body": "Sièges nautiques sur mesure: artisanat et innovation\nNous concevons et fabriquons des sièges nautiques sur mesure, où l’ artisanat italien rencontre l’ innovation technologique pour offrir une expérience de navigation de luxe. Nos sièges ne sont pas de simples meubles, mais de véritables œuvres d’art, conçues pour résister aux défis de la haute mer et sublimer l’esthétique de chaque embarcation.\nExcellence Artisanale et Matériaux Prestigieux\nChaque siège est le fruit d’une attention minutieuse aux détails. Nous sélectionnons uniquement les matériaux les plus nobles , tels que des cuirs traités pour l’environnement marin, des tissus techniques résistants aux rayons UV et à l’eau salée, ainsi que des structures en acier inoxydable ou en aluminium de qualité aérospatiale. Notre savoir-faire artisanal garantit non seulement une beauté inégalée, mais aussi une durabilité et une résistance exceptionnelles dans le temps .\nSolutions Sur Mesure pour Vos Besoins\nNous savons que chaque yacht est unique. C’est pourquoi nous proposons un service complet de conception et de personnalisation . Du choix du design aux finitions, des couleurs aux mécanismes de réglage, chaque aspect de nos sièges peut être adapté à vos préférences et aux spécifications techniques de votre embarcation. Nous collaborons avec les designers et architectes navals les plus renommés pour transformer vos visions en réalité.\nConfort et Sécurité Avant Tout Le confort n’est pas un luxe optionnel. Nos sièges sont conçus de manière ergonomique pour offrir un soutien maximal lors de la navigation, réduisant la fatigue même pendant les trajets les plus longs.\nStabilité et Sécurité de Haut Niveau Les mécanismes d’amortissement avancés absorbent les vibrations et les chocs, garantissant une stabilité supérieure. La sécurité est intégrée au design, avec des systèmes de fixation robustes conformes aux normes nautiques les plus strictes.\nSièges Artisanaux Notre philosophie repose sur deux piliers : l’artisanat et l’innovation. Chaque siège est fabriqué à la main par des artisans experts, qui transmettent des techniques traditionnelles de travail du cuir et des tissus.\nCuirs et Textiles Nautiques Nous utilisons des cuirs de première qualité, traités par des procédés spéciaux pour résister à l’eau salée, aux rayons UV et à l’humidité, tout en conservant leur souplesse et leur brillance. Nos tissus techniques, tels que Sunbrella® ou Silvertex®, sont déperlants, anti-taches et faciles à nettoyer, parfaitement adaptés à l’environnement marin.\nPourquoi choisir Selleria Yacht Design?\nProcessus intégré et fluide\nNous gérons chaque étape en interne, garantissant cohérence et qualité à chaque phase.\nTechnologies de Dernière Génération\nNous utilisons des machines et des logiciels de pointe pour optimiser le processus de production et garantir une précision maximale.\nExpérience et Expertise\nNotre équipe hautement qualifiée est en mesure de répondre aux besoins les plus complexes du secteur nautique.\nCollaboration Efficace\nNotre étroite collaboration avec Yacht Design nous permet d’offrir une gestion complète du projet.",
+    "id": 790,
+    "type": "pages"
+  },
+  {
+    "key": "press",
+    "lang": "it",
+    "path": "/press-area/",
+    "original": "/press-area/",
+    "label": "Press Area",
+    "body": "Fondo nuove competenze (FNC) La formazione YACHT DESIGN S.R.L è cofinanziata dall’Unione europea\nScarica il PDF",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "press",
+    "lang": "es",
+    "path": "/es/press-area-es/",
+    "original": "/es/press-area-es/",
+    "label": "Press Area",
+    "body": "Fondo Nuevas Competencias (FNC) La formación de YACHT DESIGN S.R.L está cofinanciada por la Unión Europea\nDescarga el PDF",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "press",
+    "lang": "fr",
+    "path": "/fr/press-area-fr/",
+    "original": "/fr/press-area-fr/",
+    "label": "Press Area",
+    "body": "Fonds Nouvelles Compétences (FNC) La formation chez YACHT DESIGN S.R.L est cofinancée par l’Union européenne\nTélécharger le PDF",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "press",
+    "lang": "en",
+    "path": "/en/press-area-en/",
+    "original": "/en/press-area-en/",
+    "label": "Press Area",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "phase1",
+    "lang": "it",
+    "path": "/fase-1-progettazione/",
+    "original": "/fase-1-progettazione/",
+    "label": "Progettazione",
+    "body": "",
+    "id": 423,
+    "type": "posts"
+  },
+  {
+    "key": "phase2",
+    "lang": "it",
+    "path": "/fase-2-modello/",
+    "original": "/fase-2-modello/",
+    "label": "Modello",
+    "body": "",
+    "id": 177,
+    "type": "posts"
+  },
+  {
+    "key": "phase3",
+    "lang": "it",
+    "path": "/fase-3-stampo/",
+    "original": "/fase-3-stampo/",
+    "label": "Stampo",
+    "body": "",
+    "id": 178,
+    "type": "posts"
+  },
+  {
+    "key": "phase4",
+    "lang": "it",
+    "path": "/fase-4-ingegnerizzazione-delle-lavorazioni/",
+    "original": "/fase-4-ingegnerizzazione-delle-lavorazioni/",
+    "label": "Ingegnerizzazione delle lavorazioni",
+    "body": "",
+    "id": 179,
+    "type": "posts"
+  },
+  {
+    "key": "phase5",
+    "lang": "it",
+    "path": "/fase-5-lavorazione-composito/",
+    "original": "/fase-5-lavorazione-composito/",
+    "label": "Lavorazione del composito",
+    "body": "",
+    "id": 180,
+    "type": "posts"
+  },
+  {
+    "key": "phase6",
+    "lang": "it",
+    "path": "/fase-6-cottura-e-post-curing-del-manufatto/",
+    "original": "/fase-6-cottura-e-post-curing-del-manufatto/",
+    "label": "Cottura e post-curing",
+    "body": "",
+    "id": 183,
+    "type": "posts"
+  },
+  {
+    "key": "phase7",
+    "lang": "it",
+    "path": "/fase-7-prima-carrozzeria/",
+    "original": "/fase-7-prima-carrozzeria/",
+    "label": "Prima carrozzeria",
+    "body": "",
+    "id": 184,
+    "type": "posts"
+  },
+  {
+    "key": "phase8",
+    "lang": "it",
+    "path": "/fase-8-seconda-carrozzeria/",
+    "original": "/fase-8-seconda-carrozzeria/",
+    "label": "Seconda carrozzeria",
+    "body": "",
+    "id": 185,
+    "type": "posts"
+  },
+  {
+    "key": "cycle",
+    "lang": "it",
+    "path": "/ciclo-produttivo/",
+    "original": "/ciclo-produttivo/",
+    "label": "Ciclo produttivo",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "profile",
+    "lang": "it",
+    "path": "/company-profile/",
+    "original": "/company-profile/",
+    "label": "Company Profile",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "account",
+    "lang": "it",
+    "path": "/il-mio-account/",
+    "original": "/il-mio-account/",
+    "label": "Area riservata",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "privacy",
+    "lang": "it",
+    "path": "/privacy-policy-ue-2/",
+    "original": "/privacy-policy-ue-2/",
+    "label": "Privacy",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "cookies",
+    "lang": "it",
+    "path": "/cookie-policy-ue-2/",
+    "original": "/cookie-policy-ue-2/",
+    "label": "Cookie Policy",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "request",
+    "lang": "it",
+    "path": "/selleria-nautica/#richiesta",
+    "original": "/selleria-nautica/#richiesta",
+    "label": "Richiesta progetto",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "technical",
+    "lang": "it",
+    "path": "/modelleria/#richiesta",
+    "original": "/modelleria/#richiesta",
+    "label": "Richiesta progetto",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "phase1",
+    "lang": "en",
+    "path": "/en/phase-1-design/",
+    "original": "/en/phase-1-design/",
+    "label": "Design",
+    "body": "",
+    "id": 611,
+    "type": "posts"
+  },
+  {
+    "key": "phase2",
+    "lang": "en",
+    "path": "/en/phase-2-model/",
+    "original": "/en/phase-2-model/",
+    "label": "Model",
+    "body": "",
+    "id": 353,
+    "type": "posts"
+  },
+  {
+    "key": "phase3",
+    "lang": "en",
+    "path": "/en/phase-3-mold/",
+    "original": "/en/phase-3-mold/",
+    "label": "Mold",
+    "body": "",
+    "id": 356,
+    "type": "posts"
+  },
+  {
+    "key": "phase4",
+    "lang": "en",
+    "path": "/en/phase-4-process-engineering/",
+    "original": "/en/phase-4-process-engineering/",
+    "label": "Process engineering",
+    "body": "",
+    "id": 359,
+    "type": "posts"
+  },
+  {
+    "key": "phase5",
+    "lang": "en",
+    "path": "/en/phase-5-composite-processing/",
+    "original": "/en/phase-5-composite-processing/",
+    "label": "Composite processing",
+    "body": "",
+    "id": 362,
+    "type": "posts"
+  },
+  {
+    "key": "phase6",
+    "lang": "en",
+    "path": "/en/phase-6-firing-and-post-curing-of-the-artifact/",
+    "original": "/en/phase-6-firing-and-post-curing-of-the-artifact/",
+    "label": "Curing and post-curing",
+    "body": "",
+    "id": 365,
+    "type": "posts"
+  },
+  {
+    "key": "phase7",
+    "lang": "en",
+    "path": "/en/phase-7-first-bodywork/",
+    "original": "/en/phase-7-first-bodywork/",
+    "label": "Initial bodywork",
+    "body": "",
+    "id": 368,
+    "type": "posts"
+  },
+  {
+    "key": "phase8",
+    "lang": "en",
+    "path": "/en/phase-8-second-bodywork/",
+    "original": "/en/phase-8-second-bodywork/",
+    "label": "Final bodywork",
+    "body": "",
+    "id": 614,
+    "type": "posts"
+  },
+  {
+    "key": "cycle",
+    "lang": "en",
+    "path": "/en/production-cycle/",
+    "original": "/en/production-cycle/",
+    "label": "Production cycle",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "profile",
+    "lang": "en",
+    "path": "/en/company-profile/",
+    "original": "/en/company-profile/",
+    "label": "Company Profile",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "account",
+    "lang": "en",
+    "path": "/en/my-account/",
+    "original": "/en/my-account/",
+    "label": "Client area",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "privacy",
+    "lang": "en",
+    "path": "/en/privacy-policy-ue-fr/",
+    "original": "/en/privacy-policy-ue-fr/",
+    "label": "Privacy",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "cookies",
+    "lang": "en",
+    "path": "/en/cookie-policy-ue/",
+    "original": "/en/cookie-policy-ue/",
+    "label": "Cookie Policy",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "request",
+    "lang": "en",
+    "path": "/en/custom-marine-seating/#request",
+    "original": "/en/custom-marine-seating/#request",
+    "label": "Project enquiry",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "technical",
+    "lang": "en",
+    "path": "/en/model-making/#request",
+    "original": "/en/model-making/#request",
+    "label": "Project enquiry",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "phase1",
+    "lang": "fr",
+    "path": "/fr/phase-1-conception/",
+    "original": "/fr/phase-1-conception/",
+    "label": "Conception",
+    "body": "",
+    "id": 613,
+    "type": "posts"
+  },
+  {
+    "key": "phase2",
+    "lang": "fr",
+    "path": "/fr/phase-2-modele/",
+    "original": "/fr/phase-2-modele/",
+    "label": "Modèle",
+    "body": "",
+    "id": 355,
+    "type": "posts"
+  },
+  {
+    "key": "phase3",
+    "lang": "fr",
+    "path": "/fr/phase-3-moisissure/",
+    "original": "/fr/phase-3-moisissure/",
+    "label": "Moule",
+    "body": "",
+    "id": 358,
+    "type": "posts"
+  },
+  {
+    "key": "phase4",
+    "lang": "fr",
+    "path": "/fr/phase-4-genie-des-procedes/",
+    "original": "/fr/phase-4-genie-des-procedes/",
+    "label": "Ingénierie des procédés",
+    "body": "",
+    "id": 361,
+    "type": "posts"
+  },
+  {
+    "key": "phase5",
+    "lang": "fr",
+    "path": "/fr/phase-5-traitement-composite/",
+    "original": "/fr/phase-5-traitement-composite/",
+    "label": "Travail du composite",
+    "body": "",
+    "id": 364,
+    "type": "posts"
+  },
+  {
+    "key": "phase6",
+    "lang": "fr",
+    "path": "/fr/phase-6-cuisson-ou-post-durcissement-du-produit/",
+    "original": "/fr/phase-6-cuisson-ou-post-durcissement-du-produit/",
+    "label": "Cuisson et post-cuisson",
+    "body": "",
+    "id": 367,
+    "type": "posts"
+  },
+  {
+    "key": "phase7",
+    "lang": "fr",
+    "path": "/fr/phase-7-premiere-carrosserie/",
+    "original": "/fr/phase-7-premiere-carrosserie/",
+    "label": "Première carrosserie",
+    "body": "",
+    "id": 370,
+    "type": "posts"
+  },
+  {
+    "key": "phase8",
+    "lang": "fr",
+    "path": "/fr/phase-8-deuxieme-carrosserie/",
+    "original": "/fr/phase-8-deuxieme-carrosserie/",
+    "label": "Seconde carrosserie",
+    "body": "",
+    "id": 618,
+    "type": "posts"
+  },
+  {
+    "key": "cycle",
+    "lang": "fr",
+    "path": "/fr/cycle-de-production/",
+    "original": "/fr/cycle-de-production/",
+    "label": "Cycle de production",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "profile",
+    "lang": "fr",
+    "path": "/fr/company-profile/",
+    "original": "/fr/company-profile/",
+    "label": "Company Profile",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "account",
+    "lang": "fr",
+    "path": "/fr/mon-compte/",
+    "original": "/fr/mon-compte/",
+    "label": "Espace client",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "privacy",
+    "lang": "fr",
+    "path": "/fr/privacy-policy-ue-es/",
+    "original": "/fr/privacy-policy-ue-es/",
+    "label": "Confidentialité",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "cookies",
+    "lang": "fr",
+    "path": "/fr/cookie-policy-ue-4/",
+    "original": "/fr/cookie-policy-ue-4/",
+    "label": "Politique de cookies",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "request",
+    "lang": "fr",
+    "path": "/fr/sellerie-nautique/#demande",
+    "original": "/fr/sellerie-nautique/#demande",
+    "label": "Demande de projet",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "technical",
+    "lang": "fr",
+    "path": "/fr/modelisme-naval/#demande",
+    "original": "/fr/modelisme-naval/#demande",
+    "label": "Demande de projet",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "phase1",
+    "lang": "es",
+    "path": "/es/fase-1-diseno/",
+    "original": "/es/fase-1-diseno/",
+    "label": "Diseño",
+    "body": "",
+    "id": 612,
+    "type": "posts"
+  },
+  {
+    "key": "phase2",
+    "lang": "es",
+    "path": "/es/fase-2-modelo/",
+    "original": "/es/fase-2-modelo/",
+    "label": "Modelo",
+    "body": "",
+    "id": 354,
+    "type": "posts"
+  },
+  {
+    "key": "phase3",
+    "lang": "es",
+    "path": "/es/fase-3-molde/",
+    "original": "/es/fase-3-molde/",
+    "label": "Molde",
+    "body": "",
+    "id": 357,
+    "type": "posts"
+  },
+  {
+    "key": "phase4",
+    "lang": "es",
+    "path": "/es/fase-4-ingenieria-de-procesos/",
+    "original": "/es/fase-4-ingenieria-de-procesos/",
+    "label": "Ingeniería de procesos",
+    "body": "",
+    "id": 360,
+    "type": "posts"
+  },
+  {
+    "key": "phase5",
+    "lang": "es",
+    "path": "/es/fase-5-procesamiento-compuesto/",
+    "original": "/es/fase-5-procesamiento-compuesto/",
+    "label": "Trabajo del compuesto",
+    "body": "",
+    "id": 363,
+    "type": "posts"
+  },
+  {
+    "key": "phase6",
+    "lang": "es",
+    "path": "/es/fase-6-coccion-o-post-curado-del-producto/",
+    "original": "/es/fase-6-coccion-o-post-curado-del-producto/",
+    "label": "Curado y poscurado",
+    "body": "",
+    "id": 366,
+    "type": "posts"
+  },
+  {
+    "key": "phase7",
+    "lang": "es",
+    "path": "/es/fase-7-primera-carroceria/",
+    "original": "/es/fase-7-primera-carroceria/",
+    "label": "Primera carrocería",
+    "body": "",
+    "id": 369,
+    "type": "posts"
+  },
+  {
+    "key": "phase8",
+    "lang": "es",
+    "path": "/es/fase-8-segunda-carroceria/",
+    "original": "/es/fase-8-segunda-carroceria/",
+    "label": "Segunda carrocería",
+    "body": "",
+    "id": 616,
+    "type": "posts"
+  },
+  {
+    "key": "cycle",
+    "lang": "es",
+    "path": "/es/ciclo-productivo/",
+    "original": "/es/ciclo-productivo/",
+    "label": "Ciclo productivo",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "profile",
+    "lang": "es",
+    "path": "/es/company-profile/",
+    "original": "/es/company-profile/",
+    "label": "Company Profile",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "account",
+    "lang": "es",
+    "path": "/es/mi-cuenta/",
+    "original": "/es/mi-cuenta/",
+    "label": "Área privada",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "privacy",
+    "lang": "es",
+    "path": "/es/privacy-policy-ue-en/",
+    "original": "/es/privacy-policy-ue-en/",
+    "label": "Privacidad",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "cookies",
+    "lang": "es",
+    "path": "/es/cookie-policy-ue-3/",
+    "original": "/es/cookie-policy-ue-3/",
+    "label": "Política de cookies",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "request",
+    "lang": "es",
+    "path": "/es/tapiceria-nautica/#solicitud",
+    "original": "/es/tapiceria-nautica/#solicitud",
+    "label": "Solicitud de proyecto",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "technical",
+    "lang": "es",
+    "path": "/es/modeleria/#solicitud",
+    "original": "/es/modeleria/#solicitud",
+    "label": "Solicitud de proyecto",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "composites",
+    "lang": "it",
+    "path": "/servizi/materiali-compositi/",
+    "original": "",
+    "label": "Materiali compositi",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "map",
+    "lang": "it",
+    "path": "/mappa-anteprima/",
+    "original": "",
+    "label": "Mappa dell’anteprima",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "composites",
+    "lang": "en",
+    "path": "/en/services/composite-materials/",
+    "original": "",
+    "label": "Composite materials",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "map",
+    "lang": "en",
+    "path": "/en/preview-sitemap/",
+    "original": "",
+    "label": "Preview sitemap",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "composites",
+    "lang": "fr",
+    "path": "/fr/services-fr/materiaux-composites/",
+    "original": "",
+    "label": "Matériaux composites",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "map",
+    "lang": "fr",
+    "path": "/fr/plan-apercu/",
+    "original": "",
+    "label": "Plan de l’aperçu",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "composites",
+    "lang": "es",
+    "path": "/es/servicios/materiales-compuestos/",
+    "original": "",
+    "label": "Materiales compuestos",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "map",
+    "lang": "es",
+    "path": "/es/mapa-vista-previa/",
+    "original": "",
+    "label": "Mapa de la vista previa",
+    "body": "",
+    "id": null,
+    "type": "pages"
+  },
+  {
+    "key": "legal-cookies-uk",
+    "lang": "it",
+    "path": "/cookie-policy-uk-it/",
+    "original": "/cookie-policy-uk-it/",
+    "id": null,
+    "type": "pages",
+    "label": "Cookie Policy (UK)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-privacy-uk",
+    "lang": "it",
+    "path": "/dichiarazione-sulla-privacy-uk-it/",
+    "original": "/dichiarazione-sulla-privacy-uk-it/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (UK)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-privacy-us",
+    "lang": "it",
+    "path": "/dichiarazione-sulla-privacy-us-it/",
+    "original": "/dichiarazione-sulla-privacy-us-it/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (US)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-disclaimer",
+    "lang": "it",
+    "path": "/disconoscimento/",
+    "original": "/disconoscimento/",
+    "id": null,
+    "type": "pages",
+    "label": "Disconoscimento",
+    "body": ""
+  },
+  {
+    "key": "legal-cookies-uk",
+    "lang": "en",
+    "path": "/en/cookie-policy-uk-en/",
+    "original": "/en/cookie-policy-uk-en/",
+    "id": null,
+    "type": "pages",
+    "label": "Cookie Policy (UK)",
+    "body": ""
+  },
+  {
+    "key": "legal-disclaimer",
+    "lang": "en",
+    "path": "/en/disclaimer/",
+    "original": "/en/disclaimer/",
+    "id": null,
+    "type": "pages",
+    "label": "Disclaimer",
+    "body": ""
+  },
+  {
+    "key": "legal-imprint",
+    "lang": "en",
+    "path": "/en/imprint-2/",
+    "original": "/en/imprint-2/",
+    "id": null,
+    "type": "pages",
+    "label": "Imprint",
+    "body": ""
+  },
+  {
+    "key": "legal-opt-out",
+    "lang": "en",
+    "path": "/en/opt-out-preferences/",
+    "original": "/en/opt-out-preferences/",
+    "id": null,
+    "type": "pages",
+    "label": "Opt-out preferences",
+    "body": ""
+  },
+  {
+    "key": "legal-privacy-uk",
+    "lang": "en",
+    "path": "/en/privacy-policy-uk-en/",
+    "original": "/en/privacy-policy-uk-en/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (UK)",
+    "body": ""
+  },
+  {
+    "key": "legal-privacy-us",
+    "lang": "en",
+    "path": "/en/privacy-policy-us-en/",
+    "original": "/en/privacy-policy-us-en/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (US)",
+    "body": ""
+  },
+  {
+    "key": "legal-cookies-uk",
+    "lang": "es",
+    "path": "/es/cookie-policy-ue-es/",
+    "original": "/es/cookie-policy-ue-es/",
+    "id": null,
+    "type": "pages",
+    "label": "Cookie Policy (UK)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-disclaimer",
+    "lang": "es",
+    "path": "/es/descargo-de-responsabilidad/",
+    "original": "/es/descargo-de-responsabilidad/",
+    "id": null,
+    "type": "pages",
+    "label": "Descargo de responsabilidad",
+    "body": ""
+  },
+  {
+    "key": "legal-imprint",
+    "lang": "es",
+    "path": "/es/imprint-3/",
+    "original": "/es/imprint-3/",
+    "id": null,
+    "type": "pages",
+    "label": "Imprint",
+    "body": ""
+  },
+  {
+    "key": "legal-privacy-uk",
+    "lang": "es",
+    "path": "/es/privacy-policy-uk-es/",
+    "original": "/es/privacy-policy-uk-es/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (UK)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-privacy-us",
+    "lang": "es",
+    "path": "/es/privacy-policy-us-es/",
+    "original": "/es/privacy-policy-us-es/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (US)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-disclaimer",
+    "lang": "fr",
+    "path": "/fr/clause-de-non-responsabilite/",
+    "original": "/fr/clause-de-non-responsabilite/",
+    "id": null,
+    "type": "pages",
+    "label": "Clause de non-responsabilité",
+    "body": ""
+  },
+  {
+    "key": "legal-cookies-uk",
+    "lang": "fr",
+    "path": "/fr/cookie-policy-uk-fr/",
+    "original": "/fr/cookie-policy-uk-fr/",
+    "id": null,
+    "type": "pages",
+    "label": "Cookie Policy (UK)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-imprint",
+    "lang": "fr",
+    "path": "/fr/imprint-4/",
+    "original": "/fr/imprint-4/",
+    "id": null,
+    "type": "pages",
+    "label": "Imprint",
+    "body": ""
+  },
+  {
+    "key": "legal-privacy-uk",
+    "lang": "fr",
+    "path": "/fr/privacy-policy-uk-fr/",
+    "original": "/fr/privacy-policy-uk-fr/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (UK)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-privacy-us",
+    "lang": "fr",
+    "path": "/fr/privacy-policy-us-fr/",
+    "original": "/fr/privacy-policy-us-fr/",
+    "id": null,
+    "type": "pages",
+    "label": "Privacy Policy (US)",
+    "body": "",
+    "documentLang": "en"
+  },
+  {
+    "key": "legal-imprint",
+    "lang": "it",
+    "path": "/imprint/",
+    "original": "/imprint/",
+    "id": null,
+    "type": "pages",
+    "label": "Imprint",
+    "body": ""
+  }
+]
