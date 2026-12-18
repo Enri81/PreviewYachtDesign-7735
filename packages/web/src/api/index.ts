@@ -1,6 +1,7 @@
 import type { RouterClient } from "@orpc/server";
 import { createApp } from "./__core/app";
 import { ping } from "./routes/ping";
+import { yachtAssistant } from "./routes/yacht-assistant";
 import { wordpress } from "./routes/wordpress";
 
 // API features are oRPC procedures, one file per feature in ./routes/,
@@ -12,6 +13,7 @@ import { wordpress } from "./routes/wordpress";
 export const router = {
   ping,
   wordpress,
+  yachtAssistant,
 };
 
 export type AppRouter = typeof router;

@@ -1,0 +1,38 @@
+.ych-assistant{position:fixed;pointer-events:auto;inset:auto max(20px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) auto;margin:0;width:min(410px,calc(100vw - 40px));height:min(560px,calc(100dvh - 40px));max-width:none;max-height:none;overflow:hidden;border:1px solid #bba07b;border-radius:16px;background:var(--bg);color:var(--ink);box-shadow:0 22px 80px #08152259;font:14px/1.5 var(--sans)}
+.ych-assistant[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.ych-assistant::backdrop{background:#08152260}
+.ych-assistant-head{background:#081522;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px}
+.ych-assistant-head span{color:#e1c398;text-transform:uppercase;font-size:10px;letter-spacing:.19em;font-weight:700}
+.ych-assistant .ych-assistant-head h2{margin:0;color:#fff;font-size:22px;line-height:1.15}
+.ych-assistant-head button,.ych-assistant-foot button{display:grid;place-items:center;min-width:44px;min-height:44px;border-radius:50%;border:1px solid #bba07b;color:white;background:#081522}
+.ych-assistant-head button:hover,.ych-assistant-foot button:not(:disabled):hover{background:#23234f}
+.ych-assistant-log{overflow:auto;overscroll-behavior:contain;padding:15px 17px;overflow-wrap:anywhere}
+.ych-assistant-intro{margin:0 0 12px}
+.ych-assistant-example{display:inline-flex;align-items:center;gap:8px;text-align:left;border:1px solid var(--border);padding:8px 11px;border-radius:8px;color:var(--ink)}
+.ych-assistant-example:hover{text-decoration:underline}
+.ych-assistant-turn{display:grid;gap:8px;margin:12px 0}
+.ych-assistant-turn p{margin:0;white-space:pre-wrap}
+.ych-assistant-question{justify-self:end;max-width:94%;border-radius:12px 12px 2px 12px;padding:9px 12px;background:#102638;color:#fff}
+.ych-assistant-turn small{display:block;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.ych-assistant-question small{color:#e1c398}
+.ych-assistant-answer{max-width:94%;background:color-mix(in srgb,var(--ink) 6%,var(--bg));border:1px solid var(--border);border-radius:12px 12px 12px 2px;padding:9px 12px}
+.ych-assistant-sources{margin-top:9px;padding-top:7px;border-top:1px solid var(--border)}
+.ych-assistant-sources ul{list-style:none;padding:0;margin:4px 0 0}
+.ych-assistant a{text-decoration:underline;text-underline-offset:.2em}
+.ych-assistant a svg{display:inline;vertical-align:middle}
+.ych-assistant-foot{border-top:1px solid var(--border);padding:12px 14px}
+.ych-assistant-foot form{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px}
+.ych-assistant-foot input{background:var(--bg);color:var(--ink);border:1px solid var(--border);border-radius:9px;padding:8px 11px;min-width:0;font-size:16px}
+.ych-assistant-foot input::placeholder{color:var(--muted);opacity:1}
+.ych-assistant-foot button:disabled{opacity:.55;cursor:not-allowed}
+.ych-assistant-meta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin-top:8px;font-size:11px;color:var(--muted)}
+.ych-assistant-meta p{margin:0}
+.ych-assistant-meta a{color:var(--ink)}
+@media(max-width:480px){.ych-assistant{inset:auto 8px max(8px,env(safe-area-inset-bottom)) 8px;width:auto;height:min(520px,calc(100dvh - 18px))}}
+
+/* The same Nauta portrait introduces the launcher and the conversation. */
+.ych-chat:has(.ych-nauta-avatar){padding:6px 14px 6px 6px;gap:8px;font-weight:650}
+.ych-nauta-avatar{display:block;flex:none;object-fit:cover;width:31px;height:31px;border:1px solid #d8bc92;border-radius:50%;background:#f0e5cd}
+.ych-assistant-identity{display:flex;align-items:center;gap:12px;min-width:0}
+.ych-assistant-identity .ych-nauta-avatar{width:46px;height:46px}
+@media(max-width:720px){.ych-chat:has(.ych-nauta-avatar){padding:6px}}

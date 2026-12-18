@@ -4,12 +4,12 @@ import { animate } from 'motion/mini';
 const editorial = [
   'main :is(h1,h2):not(.ych-hero-copy *):not(dialog *)',
   '.ych-editorial > div > p',
-  '.ych-editorial > img',
+  '.ych-editorial > .ych-photo-mark',
   '.ych-process > img',
   '.ych-tiles img',
   '.ych-product img',
   '.ych-story img',
-  '.ych-division-block figure img',
+  '.ych-division-block figure',
   '.ych-collection-photo img',
   '.ych-footer h2',
 ].join(',');

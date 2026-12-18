@@ -8,6 +8,7 @@
     },
     "build": {
       "dependsOn": ["^build"],
+      "env": ["YACHT_INDEXABLE"],
       "outputs": ["dist/**", "dist-electron/**", ".expo/**"]
     },
     "lint": {

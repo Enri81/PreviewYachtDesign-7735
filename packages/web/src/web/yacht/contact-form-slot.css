@@ -1,0 +1,7 @@
+.ych-contact-info{min-width:0}
+.ych-contact-info .ych-address{margin-top:clamp(20px,3vw,35px);padding-inline-start:clamp(14px,2vw,24px);gap:9px;overflow-wrap:anywhere}
+.ych-contact-inquiry{align-self:start;min-width:0;border:1px solid #bd9e705e;border-top-color:#dfbe8c;background:#0d2031;padding:clamp(20px,4vw,50px);scroll-margin-top:calc(var(--ych-header-height, 88px) + 12px)}
+.ych-contact-inquiry h3{font-size:clamp(26px,3vw,43px);line-height:1.08;margin:0 0 16px;color:#fff}
+.ych-wsform-slot{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.ych-wsform-slot p{max-width:44ch;margin:0 0 22px;color:#e1e7ec}
+.ych-wsform-slot .ych-action{max-width:100%;white-space:normal}
